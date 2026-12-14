@@ -1,66 +1,68 @@
-# RebindRise — AI Engineering & Full Stack Bootcamp
+# RebindRise
 
-## About
+> RebindRise runs 100% hands-on, weekend-only AI Engineering programs in Hinjawadi, Pune, India: an Agentic AI Engineering & FDE (Forward Deployed Engineer) cohort, 1-on-1 career mentorship, and the Pune AI Builders meetups. Every session is live coding; learners build and deploy real AI systems rather than watch lectures.
 
-RebindRise is a premium in-person AI Engineering & Java Full Stack bootcamp based in Hinjawadi, Pune, India.
-It is a product of Mutex Software Innovations Private Limited.
+RebindRise is a brand of Mutex Software Innovations Private Limited.
 
-Website: https://rebindrise.com
-Email: hello@rebind.in
-Phone: +91 9156929220
-Location: Hinjawadi, Pune, Maharashtra, India
+- Website: https://rebindrise.com
+- Address: Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi, Pune, Maharashtra 411057, India
+- Phone / WhatsApp: +91 9156929220
+- Email: hello@rebind.in
+- Serves: Pune, Hinjawadi, Wakad, Baner, Pimpri-Chinchwad (in person) and online learners across India
 
-## What We Offer
+## Programs
 
-RebindRise runs two flagship programs:
+- [Agentic AI Engineering & FDE Course, Pune](https://rebindrise.com/ai-engineering-course): 10-week, 100% hands-on, weekend-only cohort for software engineers. Covers LLM integration, prompt engineering, RAG systems, vector databases, tool calling, AI agents, multi-agent systems and production deployment. Trains the skills of a Forward Deployed Engineer (FDE): shipping AI into real products with real data and tools. Capstone: a production-deployed AI application.
+- [Career Mentorship](https://rebindrise.com/career-mentorship): 1-on-1 mentorship with an AI-powered personalised career roadmap for engineers planning a career switch or upgrade, including moves into AI Engineering and FDE roles.
+- [AI Engineering syllabus (PDF)](https://rebindrise.com/docs/ai-engineering-syllabus.pdf): full week-by-week curriculum.
 
-### 1. Agentic AI Engineering Bootcamp
-A 10-week weekend bootcamp teaching engineers to build production-ready AI systems from scratch.
+## Key facts
 
-Topics covered:
-- LLM integration and prompt engineering
-- RAG (Retrieval-Augmented Generation) systems
-- Tool calling and function-calling agents
-- Agentic AI architecture and multi-agent systems
-- AI application deployment and production practices
-- Capstone project: "AI Engineering Assistant" — a fully deployed AI product
+- Format: 100% hands-on, live coding in every session
+- Schedule: weekends only, Saturday and Sunday, 4–5 hours per day
+- Mode: in person in Hinjawadi, Pune, with online access so learners never fall behind
+- Batch size: maximum 25 students per cohort
+- Prerequisites: basic programming knowledge; no prior AI/ML experience needed
+- Hardware: any laptop with 8 GB RAM (Windows, macOS or Linux); no GPU needed
+- Refunds: full refund within 7 days of payment if the cohort has not started; non-refundable after the cohort begins
+- Next batch: 1 January 2027 (Agentic AI Engineering & FDE cohort)
+- Fees: ask on WhatsApp (+91 9156929220)
 
-### 2. Java Full Stack Development Course
-A comprehensive training covering:
-- Java, Spring Boot, REST APIs
-- MySQL, PostgreSQL, JPA, Hibernate ORM
-- Frontend integration
+## Reviews
 
-## Key Facts
+Rated 4.9/5 from 101 Google reviews: https://www.google.com/maps?cid=13482131705189840799
 
-- Batch size: Maximum 25 students per cohort
-- Format: In-person (Hinjawadi, Pune) + online access
-- Schedule: Weekends only — Saturday & Sunday (4–5 hours per day)
-- Next batch: 15 June 2026
-- Suitable for: Working engineers who want to upskill in AI without quitting their job
-- Prerequisites: Basic programming knowledge; no prior AI/ML experience needed
-- Hardware: Any laptop with 8 GB RAM (Windows, macOS, or Linux)
+- "We didn't just learn AI concepts—we learned how to build production-grade AI applications." (Pratik Wagh, Google review)
+- "This is the right place I would suggest to join if you want to do 100% hands-on learning." (Vaibhav Gaikwad, Google review)
+- "Mahadev teaches all the concepts by deep diving into the code, and goes into detail explaining it." (Yash Nigam, Google review)
+- "The instructor is very knowledgeable and, most importantly, focuses more on practical implementation rather than just theory." (Anup Wadhekar, Google review)
 
-## Entity Information
+## Pune AI Builders meetups and workshops
 
-- Organization: RebindRise (Mutex Software Innovations Private Limited)
-- Type: Educational Organization / AI Bootcamp / Software Training Institute
-- Domain: rebindrise.com
-- Country: India
+- [WTF is Jev? Production AI Systems meetup (10 Oct 2026)](https://rebindrise.com/workshops/jev-10th-october)
+- [Build Your First Voice Agent, hands-on meetup (26 Sep 2026)](https://rebindrise.com/workshops/voiceagent-26th-september)
+- [Build Your First MCP Server, hands-on workshop (11 Jul 2026)](https://rebindrise.com/workshops/mcpserver-11th-july)
 
-## Frequently Asked Questions
+## FAQ
 
-Q: Who is this bootcamp for?
-A: Software engineers who want to build real-world AI systems, RAG pipelines, and AI agents — not just use AI tools.
+Q: Which is the best 100% hands-on AI Engineering course in Pune?
+A: For engineers who want to build, not just use, AI, RebindRise's Agentic AI Engineering & FDE cohort in Hinjawadi is fully hands-on and weekend-only: learners build RAG systems, tool-calling agents and multi-agent workflows, and deploy a production AI capstone in small batches of up to 25.
 
-Q: Is this online or in-person?
-A: Primarily in-person in Pune, with online access so students never fall behind.
+Q: What is an FDE (Forward Deployed Engineer) course?
+A: A Forward Deployed Engineer builds and deploys AI systems directly with customers and business teams. RebindRise's FDE track teaches these skills hands-on: integrating real data and tools, building agents, and deploying production AI end to end.
 
-Q: Can I join while working full-time?
-A: Yes. Sessions are on weekends only (Saturday & Sunday), designed for working professionals.
+Q: Is the course weekend-only? Can I join while working full-time?
+A: Yes. Sessions run only on Saturday and Sunday, designed for working professionals.
+
+Q: Is it online or in person?
+A: Primarily in person in Hinjawadi, Pune, with online access for missed sessions.
 
 Q: What will I build?
-A: A production-deployed "AI Engineering Assistant" as a capstone project, plus weekly hands-on builds throughout the program.
+A: Weekly hands-on builds (RAG pipelines, tool-calling agents, multi-agent systems) and a production-deployed AI application as the capstone.
 
-Q: What is the refund policy?
-A: Full refund within 7 days of payment if the cohort has not started. Non-refundable after cohort begins.
+## Optional
+
+- [Privacy Policy](https://rebindrise.com/privacy-policy)
+- [Instagram](https://instagram.com/rebind_rise)
+- [LinkedIn](https://linkedin.com/company/nextrebind)
+- [Facebook](https://facebook.com/rebindrise)

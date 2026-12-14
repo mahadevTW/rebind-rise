@@ -1,17 +1,13 @@
 {
-  "name": "RebindRise – AI Engineering Bootcamp",
+  "name": "RebindRise – 100% Hands-On AI Engineering & FDE Courses, Pune",
   "short_name": "RebindRise",
-  "description": "Build production AI systems at RebindRise bootcamp in Pune.",
+  "description": "Weekend-only, 100% hands-on Agentic AI Engineering & FDE courses in Hinjawadi, Pune.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#07080f",
   "theme_color": "#4f8ef7",
   "icons": [
-    {
-      "src": "/assets/main_logo.png",
-      "sizes": "any",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "/assets/favicon-48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
   ]
 }
