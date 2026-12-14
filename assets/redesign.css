@@ -1,4 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
+/* Google Fonts are loaded non-blocking from each page <head> (see <link rel="preload" ... as="style">) */
+
+/* Reserve layout space from width/height attributes without distorting images */
+img { height: auto; }
 
 /* Hero carousel heading font (Poppins SemiBold, SIL OFL 1.1) - self-hosted, used ONLY by the carousel h1 below */
 @font-face {
@@ -358,7 +361,10 @@ body > section:first-of-type:not(.page-wrap)::before {
 .hero-bg h1,
 .hero-bg h2,
 .hero-bg h3,
-body > section:first-of-type:not(.page-wrap) h1 {
+body > section:first-of-type:not(.page-wrap) h1,
+#hero h2.hero-title,
+.hero-bg h2.hero-title,
+body > section:first-of-type:not(.page-wrap) h2.hero-title {
   color: #fff !important;
   font-size: clamp(2.65rem, 6vw, 5.8rem) !important;
   line-height: 0.98 !important;
@@ -1135,7 +1141,10 @@ body > .card {
 
   #hero h1,
   .hero-bg h1,
-  body > section:first-of-type:not(.page-wrap) h1 {
+  body > section:first-of-type:not(.page-wrap) h1,
+#hero h2.hero-title,
+  .hero-bg h2.hero-title,
+  body > section:first-of-type:not(.page-wrap) h2.hero-title {
     font-size: clamp(2.45rem, 12vw, 4rem) !important;
   }
 
@@ -1594,7 +1603,7 @@ body.rr-site > .mobile-menu {
 
 .rr-immersive-hero .hero-slider {
   display: flex !important;
-  width: 400% !important;
+  width: 300% !important;
   min-height: calc(100vh - 82px) !important;
   height: 100% !important;
   position: relative !important;
@@ -1602,7 +1611,7 @@ body.rr-site > .mobile-menu {
 }
 
 .rr-immersive-hero .hero-slide {
-  width: calc(100% / 4) !important;
+  width: calc(100% / 3) !important;
   min-height: calc(100vh - 82px) !important;
   height: auto !important;
   display: flex !important;
@@ -1665,7 +1674,8 @@ body.rr-site > .mobile-menu {
   margin: 0 !important;
 }
 
-.rr-immersive-hero h1 {
+.rr-immersive-hero h1,
+.rr-immersive-hero h2.hero-title {
   max-width: 740px !important;
   font-size: clamp(1.6rem, 2.3vw, 2.35rem) !important;
   line-height: 1.15 !important;
@@ -1678,7 +1688,8 @@ body.rr-site > .mobile-menu {
 }
 
 .rr-immersive-hero h1 .gradient,
-#hero h1 .gradient {
+#hero h1 .gradient,
+#hero h2.hero-title .gradient {
   background: linear-gradient(90deg, #60a5fa, #c084fc, #38bdf8) !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -3416,7 +3427,8 @@ body.rr-site > .mobile-menu {
     max-width: 100% !important;
   }
 
-  .rr-immersive-hero h1 {
+  .rr-immersive-hero h1,
+.rr-immersive-hero h2.hero-title {
     font-size: clamp(1.75rem, 5.5vw, 2.3rem) !important;
     text-align: center !important;
   }
@@ -3480,7 +3492,8 @@ body.rr-site > .mobile-menu {
 }
 
 @media (max-width: 620px) {
-  .rr-immersive-hero h1 {
+  .rr-immersive-hero h1,
+.rr-immersive-hero h2.hero-title {
     font-size: clamp(1.5rem, 6.5vw, 1.95rem) !important;
     line-height: 1.18 !important;
   }
@@ -4822,14 +4835,16 @@ body.rr-site > .mobile-menu {
 }
 
 /* Hero carousel main heading ONLY (4 slide <h1>s inside #heroSlider). Does not affect any other heading. */
-#heroSlider .hero-slide .hero-inner h1 {
+#heroSlider .hero-slide .hero-inner h1,
+#heroSlider .hero-slide .hero-inner h2.hero-title {
   font-family: "RR Hero Heading", "Poppins", "Inter", sans-serif !important;
   font-weight: 600 !important;
   letter-spacing: -0.01em !important;
 }
 
 /* Poppins descenders are deeper than Inter's; extend the gradient paint area so p/g/y are not clipped (net layout unchanged). */
-#heroSlider .hero-slide .hero-inner h1 .gradient {
+#heroSlider .hero-slide .hero-inner h1 .gradient,
+#heroSlider .hero-slide .hero-inner h2.hero-title .gradient {
   padding-bottom: 0.16em;
   margin-bottom: -0.16em;
   -webkit-box-decoration-break: clone;
@@ -5057,17 +5072,20 @@ body.rr-site > .mobile-menu {
   }
 
   /* Workshop hero: give the heading breathing room and a normal line-height */
-  #hero .eyebrow + h1 {
+  #hero .eyebrow + h1,
+#hero .eyebrow + h2.hero-title {
     line-height: 1.12 !important;
     margin-bottom: 18px !important;
   }
 
   /* "Jev?" gradient was blue-on-blue; keep the accent but make it legible on the dark hero */
-  #hero .eyebrow + h1 + p.sub {
+  #hero .eyebrow + h1 + p.sub,
+#hero .eyebrow + h2.hero-title + p.sub {
     margin-bottom: 22px !important;
   }
 
-  #hero .eyebrow + h1 span {
+  #hero .eyebrow + h1 span,
+#hero .eyebrow + h2.hero-title span {
     background: linear-gradient(90deg, #9cc4ff, #e8f1ff) !important;
     -webkit-background-clip: text !important;
     background-clip: text !important;
@@ -5149,3 +5167,103 @@ body.rr-site > .mobile-menu {
     min-height: 48px;
   }
 }
+
+/* Lightweight map card (replaces Google Maps iframes: no third-party JS on page load) */
+.rr-map-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  text-decoration: none;
+  color: inherit;
+  background:
+    linear-gradient(rgba(79, 142, 247, 0.08) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, rgba(79, 142, 247, 0.08) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(135deg, rgba(79, 142, 247, 0.12), rgba(34, 211, 238, 0.08));
+  transition: background-color .2s, transform .15s;
+}
+.rr-map-link:hover { transform: translateY(-1px); }
+.rr-map-pin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #4f8ef7;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(79, 142, 247, 0.35);
+}
+.rr-map-text { display: flex; flex-direction: column; gap: 2px; line-height: 1.3; }
+.rr-map-text strong { font-size: 0.85rem; font-weight: 700; }
+.rr-map-text small { font-size: 0.78rem; color: #4f8ef7; font-weight: 600; }
+
+/* Homepage slider: slides 2-4 use <h2 class="hero-title"> (one H1 per page) and share every hero-h1 rule above. */
+
+/* Past events: registration buttons shown but disabled */
+.btn-register.is-disabled,
+.hero-cta-primary.is-disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  box-shadow: none !important;
+  filter: grayscale(0.5);
+}
+
+/* Google reviews (text cards + rating badge) */
+.rr-reviews { margin: 28px auto 44px; }
+.rr-rating-badge {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 28px;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  text-decoration: none;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.rr-rating-score { font-family: "Manrope", sans-serif; font-size: 2.1rem; font-weight: 800; line-height: 1; color: var(--ink); }
+.rr-rating-body { display: flex; flex-direction: column; gap: 2px; font-size: 0.9rem; color: var(--secondary); }
+.rr-rating-body strong { color: var(--ink); }
+.rr-rating-cta { font-size: 0.85rem; font-weight: 700; color: var(--electric); }
+.rr-rating-badge:hover .rr-rating-cta { text-decoration: underline; }
+.rr-review-stars { color: #f5b301; letter-spacing: 2px; font-size: 1rem; line-height: 1; }
+.rr-star-off { color: #d5dbe5; }
+.rr-review-grid { columns: 3 300px; column-gap: 20px; }
+.rr-review {
+  break-inside: avoid;
+  margin: 0 0 20px;
+  padding: 22px 22px 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+.rr-review-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.rr-review-avatar {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--electric), var(--sky)); color: #fff; font-weight: 800;
+}
+.rr-review figcaption { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rr-review figcaption strong { color: var(--ink); font-size: 0.95rem; }
+.rr-review figcaption span { color: var(--secondary); font-size: 0.78rem; }
+.rr-review-g {
+  margin-left: auto; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line);
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 700 0.8rem/1 Arial, sans-serif; color: #4285f4;
+}
+.rr-review blockquote { margin: 12px 0 0; }
+.rr-review blockquote p { color: var(--text); font-size: 0.9rem; line-height: 1.7; margin: 0; }
+#reviews { padding: 72px 5%; }

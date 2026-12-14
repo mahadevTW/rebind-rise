@@ -1,4 +1,22 @@
+# rebindrise.com
 User-agent: *
 Allow: /
+Disallow: /design/
+Disallow: /assets/og-jev.html
+
+# AI search and answer engines are welcome (AEO)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /design/
 
 Sitemap: https://rebindrise.com/sitemap.xml

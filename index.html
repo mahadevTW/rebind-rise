@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Engineering Course in Pune | RebindRise</title>
-  <meta name="description"
-    content="Looking for AI &amp; IT courses near Wakad and Pimpri? Join Rebind Rise for Generative AI, AI Engineering Cohort, and Full Stack Development training with industry-focused learning and expert mentorship." />
-  <meta name="robots" content="index,follow" />
+  <title>100% Hands-On AI Engineering &amp; FDE Course, Pune | RebindRise</title>
+  <meta name="description" content="Pune's 100% hands-on, weekend-only Agentic AI Engineering &amp; FDE (Forward Deployed Engineer) cohort. Build RAG, AI agents &amp; production AI apps. Small batches." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
   <link rel="canonical" href="https://rebindrise.com/" />
-  <link rel="icon" type="image/png" href="/assets/img.png" />
-  <link rel="apple-touch-icon" href="/assets/main_logo.png" />
+  <meta name="author" content="RebindRise" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon-192.png" />
   <link rel="manifest" href="/manifest.json" />
   <meta name="theme-color" content="#07080f" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="RebindRise" />
-  <meta property="og:title" content="AI Engineering Cohort in Pune | RebindRise" />
-  <meta property="og:description"
-    content="Build production AI systems at RebindRise cohort in Pune. Learn RAG, AI agents, tool calling & Java full stack development with expert mentorship." />
+  <meta property="og:title" content="100% Hands-On AI Engineering &amp; FDE Course, Pune | RebindRise" />
+  <meta property="og:description" content="Pune's 100% hands-on, weekend-only Agentic AI Engineering &amp; FDE (Forward Deployed Engineer) cohort. Build RAG, AI agents &amp; production AI apps. Small batches." />
   <meta property="og:url" content="https://rebindrise.com/" />
   <meta property="og:image" content="https://rebindrise.com/assets/og-preview.png" />
   <meta property="og:image:width" content="1200" />
@@ -28,9 +28,8 @@
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AI Engineering Cohort in Pune | RebindRise" />
-  <meta name="twitter:description"
-    content="Build production AI systems at RebindRise cohort in Pune. Learn RAG, AI agents, tool calling & Java full stack development with expert mentorship." />
+  <meta name="twitter:title" content="100% Hands-On AI Engineering &amp; FDE Course, Pune | RebindRise" />
+  <meta name="twitter:description" content="Pune's 100% hands-on, weekend-only Agentic AI Engineering &amp; FDE (Forward Deployed Engineer) cohort. Build RAG, AI agents &amp; production AI apps. Small batches." />
   <meta name="twitter:image" content="https://rebindrise.com/assets/og-preview.png" />
 
   <!-- Google Tag Manager -->
@@ -45,9 +44,9 @@
   <!-- End Google Tag Manager -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
-    rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap" /></noscript>
   <style>
     *,
     *::before,
@@ -466,7 +465,7 @@
     /* Slider track */
     .hero-slider {
       display: flex;
-      width: 400%;
+      width: 300%;
       min-height: calc(100vh - 82px);
       height: 100%;
       transition: transform 0.7s cubic-bezier(0.77, 0, 0.18, 1);
@@ -475,7 +474,7 @@
     }
 
     .hero-slide {
-      width: calc(100% / 4);
+      width: calc(100% / 3);
       min-height: calc(100vh - 82px);
       height: auto;
       display: flex;
@@ -535,7 +534,8 @@
       display: inline-flex;
     }
 
-    .hero-inner h1 {
+    .hero-inner h1,
+.hero-inner h2.hero-title {
       text-align: left;
     }
 
@@ -637,7 +637,8 @@
       }
     }
 
-    #hero h1 {
+    #hero h1,
+#hero h2.hero-title {
       font-size: clamp(1.65rem, 3vw, 2.6rem);
       font-weight: 900;
       line-height: 1.12;
@@ -646,21 +647,24 @@
       margin-bottom: 10px;
     }
 
-    #hero h1 .gradient {
+    #hero h1 .gradient,
+#hero h2.hero-title .gradient {
       background: linear-gradient(90deg, var(--blue-bright), var(--purple), var(--cyan));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
-    #hero h1 .gradient-green {
+    #hero h1 .gradient-green,
+#hero h2.hero-title .gradient-green {
       background: linear-gradient(90deg, var(--green), var(--cyan));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
-    #hero h1 .gradient-orange {
+    #hero h1 .gradient-orange,
+#hero h2.hero-title .gradient-orange {
       background: linear-gradient(90deg, var(--orange), #f59e0b, var(--green));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -2418,7 +2422,8 @@
       }
 
       .hero-inner h1,
-      .hero-inner .sub {
+      .hero-inner .sub,
+.hero-inner h2.hero-title{
         text-align: center;
       }
 
@@ -2514,7 +2519,8 @@
       }
 
       /* hero */
-      #hero h1 {
+      #hero h1,
+#hero h2.hero-title {
         font-size: 1.75rem;
         letter-spacing: -0.8px;
         line-height: 1.12;
@@ -2558,7 +2564,8 @@
       }
 
       .hero-inner h1,
-      .hero-inner .sub {
+      .hero-inner .sub,
+.hero-inner h2.hero-title{
         text-align: center;
       }
 
@@ -2785,7 +2792,8 @@
 
     /* very small phones */
     @media (max-width: 380px) {
-      #hero h1 {
+      #hero h1,
+#hero h2.hero-title {
         font-size: 1.75rem;
       }
 
@@ -2939,204 +2947,281 @@
     }
   </style>
 
-  <!-- Schema Markup: Organization + LocalBusiness -->
+  <!-- Structured data (schema.org) -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rebindrise.com/#website",
+      "url": "https://rebindrise.com/",
+      "name": "RebindRise",
+      "alternateName": "Rebind Rise",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://rebindrise.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "EducationalOrganization",
+        "LocalBusiness"
+      ],
+      "@id": "https://rebindrise.com/#organization",
+      "name": "RebindRise",
+      "alternateName": [
+        "Rebind Rise",
+        "Pune AI Builders"
+      ],
+      "legalName": "Mutex Software Innovations Private Limited",
+      "url": "https://rebindrise.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rebindrise.com/assets/main_logo.png",
+        "width": 1250,
+        "height": 199
+      },
+      "image": "https://rebindrise.com/assets/og-preview.png",
+      "description": "RebindRise runs 100% hands-on, weekend-only AI Engineering programs in Hinjawadi, Pune: an Agentic AI Engineering / FDE (Forward Deployed Engineer) cohort, 1-on-1 career mentorship, and the Pune AI Builders meetups.",
+      "telephone": "+91-9156929220",
+      "email": "hello@rebind.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411057",
+        "addressCountry": "IN"
+      },
+      "hasMap": "https://www.google.com/maps?cid=13482131705189840799",
+      "areaServed": [
         {
-            "@context": "https://schema.org",
-            "@graph": [
-                {
-                    "@type": "Organization",
-                    "@id": "https://rebindrise.com/#organization",
-                    "name": "RebindRise",
-                    "legalName": "Mutex Software Innovations Private Limited",
-                    "url": "https://rebindrise.com",
-                    "logo": {
-                        "@type": "ImageObject",
-                        "url": "https://rebindrise.com/assets/main_logo.png"
-                    },
-                    "contactPoint": {
-                        "@type": "ContactPoint",
-                        "telephone": "+91-9156929220",
-                        "email": "hello@rebind.in",
-                        "contactType": "customer service",
-                        "availableLanguage": "English"
-                    },
-                    "address": {
-                        "@type": "PostalAddress",
-                        "streetAddress": "Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi",
-                        "addressLocality": "Pune",
-                        "addressRegion": "Maharashtra",
-                        "postalCode": "411057",
-                        "addressCountry": "IN"
-                    },
-                    "sameAs": [
-                        "https://www.facebook.com/rebindrise",
-                        "https://www.instagram.com/rebind_rise"
-                    ]
-                },
-                {
-                    "@type": "EducationalOrganization",
-                    "@id": "https://rebindrise.com/#local-business",
-                    "name": "RebindRise",
-                    "url": "https://rebindrise.com",
-                    "telephone": "+91-9156929220",
-                    "email": "hello@rebind.in",
-                    "address": {
-                        "@type": "PostalAddress",
-                        "streetAddress": "Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi",
-                        "addressLocality": "Pune",
-                        "addressRegion": "Maharashtra",
-                        "postalCode": "411057",
-                        "addressCountry": "IN"
-                    },
-                    "openingHours": "Sa-Su 09:00-18:00",
-                    "priceRange": "₹₹",
-                    "aggregateRating": {
-                        "@type": "AggregateRating",
-                        "ratingValue": "4.9",
-                        "bestRating": "5",
-                        "worstRating": "1",
-                        "reviewCount": "150"
-                    }
-                },
-                {
-                    "@type": "Course",
-                    "@id": "https://rebindrise.com/#course-ai",
-                    "name": "Agentic AI Engineering Cohort",
-                    "description": "A premium 10-week hands-on cohort for software engineers to build real-world AI applications, RAG systems, AI agents, tool-calling pipelines, and deploy production-ready AI products.",
-                    "url": "https://rebindrise.com",
-                    "provider": {
-                        "@type": "Organization",
-                        "@id": "https://rebindrise.com/#organization"
-                    },
-                    "courseMode": ["onsite", "online"],
-                    "educationalLevel": "Intermediate",
-                    "teaches": ["AI Engineering", "RAG Systems", "AI Agents", "Tool Calling", "LLM Integration", "Production AI Deployment"],
-                    "inLanguage": "en",
-                    "aggregateRating": {
-                        "@type": "AggregateRating",
-                        "ratingValue": "4.9",
-                        "bestRating": "5",
-                        "worstRating": "1",
-                        "reviewCount": "150"
-                    },
-                    "hasCourseInstance": {
-                        "@type": "CourseInstance",
-                        "courseMode": "onsite",
-                        "location": {
-                            "@type": "Place",
-                            "name": "RebindRise",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi",
-                                "addressLocality": "Pune",
-                                "addressRegion": "Maharashtra",
-                                "addressCountry": "IN"
-                            }
-                        },
-                        "startDate": "2026-08-15",
-                        "courseSchedule": {
-                            "@type": "Schedule",
-                            "byDay": ["Saturday", "Sunday"],
-                            "duration": "PT5H"
-                        }
-                    }
-                },
-                {
-                    "@type": "Course",
-                    "@id": "https://rebindrise.com/#course-java",
-                    "name": "Java Full Stack Development Course",
-                    "description": "A comprehensive Java Full Stack Development training covering Spring Boot, REST APIs, MySQL, PostgreSQL, JPA, Hibernate ORM, and React — with industry-grade project experience.",
-                    "url": "https://rebindrise.com",
-                    "provider": {
-                        "@type": "Organization",
-                        "@id": "https://rebindrise.com/#organization"
-                    },
-                    "courseMode": ["onsite", "online"],
-                    "educationalLevel": "Intermediate",
-                    "teaches": ["Java", "Spring Boot", "REST APIs", "MySQL", "PostgreSQL", "JPA", "Hibernate", "Full Stack Development"],
-                    "inLanguage": "en",
-                    "aggregateRating": {
-                        "@type": "AggregateRating",
-                        "ratingValue": "4.9",
-                        "bestRating": "5",
-                        "worstRating": "1",
-                        "reviewCount": "150"
-                    }
-                },
-                {
-                    "@type": "Person",
-                    "@id": "https://rebindrise.com/#founder",
-                    "name": "Founder & Lead Instructor",
-                    "jobTitle": "AI Engineer & Lead Instructor",
-                    "worksFor": {
-                        "@type": "Organization",
-                        "@id": "https://rebindrise.com/#organization"
-                    },
-                    "knowsAbout": ["AI Engineering", "RAG Systems", "AI Agents", "Agentic AI", "Full Stack Development", "LLM Integration"],
-                    "email": "hello@rebind.in"
-                }
-            ]
+          "@type": "City",
+          "name": "Pune"
+        },
+        {
+          "@type": "Place",
+          "name": "Hinjawadi"
+        },
+        {
+          "@type": "Place",
+          "name": "Wakad"
+        },
+        {
+          "@type": "Place",
+          "name": "Pimpri-Chinchwad"
+        },
+        {
+          "@type": "Place",
+          "name": "Baner"
         }
-    </script>
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "priceRange": "₹₹",
+      "knowsAbout": [
+        "AI Engineering",
+        "Agentic AI",
+        "Forward Deployed Engineering",
+        "RAG",
+        "AI Agents",
+        "Tool Calling",
+        "LLM Integration"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-9156929220",
+        "email": "hello@rebind.in",
+        "contactType": "admissions",
+        "areaServed": "IN",
+        "availableLanguage": [
+          "English",
+          "Hindi",
+          "Marathi"
+        ]
+      },
+      "sameAs": [
+        "https://www.facebook.com/rebindrise",
+        "https://www.instagram.com/rebind_rise",
+        "https://www.linkedin.com/company/nextrebind",
+        "https://www.google.com/maps?cid=13482131705189840799"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.5903313,
+        "longitude": 73.7481645
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rebindrise.com/#webpage",
+      "url": "https://rebindrise.com/",
+      "name": "100% Hands-On AI Engineering & FDE Course, Pune | RebindRise",
+      "description": "Pune's 100% hands-on, weekend-only Agentic AI Engineering & FDE (Forward Deployed Engineer) cohort. Build RAG, AI agents & production AI apps. Small batches.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://rebindrise.com/#website"
+      },
+      "publisher": {
+        "@id": "https://rebindrise.com/#organization"
+      },
+      "dateModified": "2026-12-14",
+      "about": {
+        "@id": "https://rebindrise.com/#organization"
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://rebindrise.com/ai-engineering-course#course",
+      "name": "Agentic AI Engineering & FDE Cohort (100% Hands-On, Weekend-Only)",
+      "alternateName": [
+        "AI Engineering Course in Pune",
+        "FDE Course Pune",
+        "Forward Deployed Engineer Course"
+      ],
+      "description": "A 10-week, 100% hands-on, weekend-only Agentic AI Engineering course in Hinjawadi, Pune that trains software engineers as Forward Deployed Engineers (FDE). Build RAG systems, tool-calling pipelines, AI agents and multi-agent systems, and deploy a production AI product as your capstone.",
+      "url": "https://rebindrise.com/ai-engineering-course",
+      "provider": {
+        "@id": "https://rebindrise.com/#organization"
+      },
+      "educationalLevel": "Intermediate",
+      "coursePrerequisites": "Basic programming knowledge. No prior AI/ML experience needed.",
+      "teaches": [
+        "AI Engineering",
+        "Agentic AI",
+        "Forward Deployed Engineering",
+        "RAG Systems",
+        "Tool Calling",
+        "AI Agents",
+        "Multi-Agent Systems",
+        "LLM Integration",
+        "Vector Databases",
+        "Production AI Deployment"
+      ],
+      "keywords": "100% hands-on AI engineering course, weekend-only AI course Pune, FDE course, Forward Deployed Engineer course, Agentic AI Engineering, AI Engineering course in Pune, best hands-on AI engineering course Pune, RAG, AI agents, tool calling, LLM engineering",
+      "inLanguage": "en",
+      "timeRequired": "P10W",
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": [
+          "Onsite",
+          "Online"
+        ],
+        "location": {
+          "@type": "Place",
+          "name": "RebindRise, Hinjawadi",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Office No. 604, 6th Floor, Suratwala Mark Plazzo, Hinjawadi",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "postalCode": "411057",
+            "addressCountry": "IN"
+          }
+        },
+        "startDate": "2027-01-01",
+        "courseSchedule": {
+          "@type": "Schedule",
+          "byDay": [
+            "https://schema.org/Saturday",
+            "https://schema.org/Sunday"
+          ],
+          "duration": "PT5H",
+          "repeatFrequency": "P1W"
+        },
+        "courseWorkload": "PT100H"
+      },
+      "offers": {
+        "@type": "Offer",
+        "category": "Paid",
+        "availability": "https://schema.org/InStock",
+        "url": "https://rebindrise.com/ai-engineering-course"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://rebindrise.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the RebindRise AI Engineering course 100% hands-on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every session is live coding: you write, debug and ship code in class instead of watching slides. Over 10 weeks you build RAG pipelines, tool-calling agents and multi-agent systems, and finish with a production-deployed capstone project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the AI Engineering cohort weekend-only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Classes run only on Saturdays and Sundays (4–5 hours a day) at our Hinjawadi, Pune centre, so working engineers can upskill without leaving their job. Online access is available if you miss a session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an FDE (Forward Deployed Engineer) course?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Forward Deployed Engineer (FDE) builds and deploys AI systems directly with customers and business teams, turning LLMs, RAG and AI agents into working products. The RebindRise Agentic AI Engineering cohort trains these FDE skills hands-on: integrating real data and tools, building agents, and deploying production AI end to end."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best Artificial Intelligence course in Pune?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you want to build, not just use, AI, choose a course that is 100% hands-on. RebindRise's Agentic AI Engineering & FDE cohort in Hinjawadi, Pune is weekend-only and fully live-coding: you build RAG systems, tool-calling AI agents and multi-agent workflows, and deploy a production AI capstone, in small batches with direct mentor support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Rebind Rise located near Hinjewadi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Rebind Rise is easily accessible for students from Hinjewadi, Wakad, Pimpri, and nearby Pune areas. We provide industry-focused AI and IT training to help learners build successful careers in technology."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is included in the AI Engineering Cohort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our AI Engineering Cohort covers AI fundamentals, Generative AI, Large Language Models (LLMs), prompt engineering, model deployment, and project-based learning. Students gain practical experience through hands-on assignments and industry-relevant projects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can join the AI Engineering cohort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our courses are suitable for students, fresh graduates, working professionals, and career changers who want to build skills in Artificial Intelligence and Full Stack Development. No advanced technical background is required to get started."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide placement assistance after course completion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Rebind Rise offers placement assistance, career guidance, resume-building support, and interview preparation. We help students enhance their employability and prepare for opportunities in the IT industry."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 
-  <!-- Schema Markup: FAQ -->
-  <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "How many students are in each batch?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Maximum 25 students per cohort. We intentionally keep batches small so every student gets individual attention and real debugging time — not just passive watching."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What are the prerequisites for the AI Engineering cohort?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Basic programming knowledge is required. Python familiarity is helpful but not mandatory — we bring you up to speed. No prior AI or ML experience needed. You need a laptop and a willingness to code from session one."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is the RebindRise cohort online or in-person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Primarily in-person at our Hinjawadi, Pune office. Online access is provided for students who cannot attend a session in person, so you never fall behind."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What is the refund or cancellation policy?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Full refund within 7 days of payment if the cohort has not yet started. After the cohort begins, fees are non-refundable. Contact us on WhatsApp or email for any special circumstances."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What laptop or hardware do I need?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Any laptop with 8 GB RAM running Windows, macOS, or Linux. We run everything via Python in VS Code — no specialised GPU required. API calls go to cloud-hosted models, so your hardware only needs to run code."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can I take this cohort while working full-time?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes — the program runs Saturday and Sunday only (4–5 hours each day). It is specifically designed for working engineers who want to upskill without quitting their job."
-                    }
-                }
-            ]
-        }
-    </script>
   <link rel="stylesheet" href="./assets/redesign.css">
   <script type="module" src="./assets/redesign.js"></script>
 </head>
@@ -3151,25 +3236,23 @@
   <header>
     <nav id="navbar">
       <div class="nav-inner">
-        <a href="./index.html" class="nav-logo" title="Rebind Rise" aria-label="Rebind Rise home">
-          <img src="assets/main_logo.png" alt="RebindRise" class="nav-logo-img" />
+        <a href="/" class="nav-logo" title="Rebind Rise" aria-label="Rebind Rise home">
+          <img decoding="async" width="500" height="80" src="assets/main_logo.webp" alt="RebindRise" class="nav-logo-img" />
         </a>
         <ul class="nav-links-desktop">
           <li class="nav-dropdown">
             <a href="#courses">Courses <span class="drop-arrow">▾</span></a>
             <div class="drop-menu">
-              <a href="./ai-engineering-course.html">AI Engineering Cohort<span class="drop-sub">RAG, AI Agents, LLM
+              <a href="/ai-engineering-course">AI Engineering Cohort<span class="drop-sub">RAG, AI Agents, LLM
                   Integration</span></a>
-              <a href="./java-full-stack-course.html">Java Full Stack<span class="drop-sub">Spring Boot, REST APIs,
-                  Databases</span></a>
-              <a href="./career-mentorship.html">Career Mentorship<span class="drop-sub">1-on-1 guidance &amp;
+              <a href="/career-mentorship">Career Mentorship<span class="drop-sub">1-on-1 guidance &amp;
                   roadmap</span></a>
             </div>
           </li>
           <li><a href="#diff">Why Us</a></li>
           <li><a href="#who">Who Joins</a></li>
           <li><a href="#testimonials">Testimonials</a></li>
-          <li><a href="/workshops/jev-10th-october.html">Meetup</a></li>
+          <li><a href="/workshops/jev-10th-october">Meetup</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <div class="nav-right">
@@ -3186,15 +3269,14 @@
           onclick="this.nextElementSibling.classList.toggle('open');this.querySelector('.mc').textContent=this.nextElementSibling.classList.contains('open')?'▲':'▾'">
           Courses <span class="mc">▾</span></div>
         <div class="mobile-courses-body">
-          <a href="./ai-engineering-course.html" onclick="closeMobile()">AI Engineering Cohort</a>
-          <a href="./java-full-stack-course.html" onclick="closeMobile()">Java Full Stack</a>
-          <a href="./career-mentorship.html" onclick="closeMobile()">Career Mentorship</a>
+          <a href="/ai-engineering-course" onclick="closeMobile()">AI Engineering Cohort</a>
+          <a href="/career-mentorship" onclick="closeMobile()">Career Mentorship</a>
         </div>
       </div>
       <a href="#diff" onclick="closeMobile()">Why Us</a>
       <a href="#who" onclick="closeMobile()">Who Should Join</a>
       <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
-      <a href="/workshops/jev-10th-october.html" onclick="closeMobile()">Meetup</a>
+      <a href="/workshops/jev-10th-october" onclick="closeMobile()">Meetup</a>
       <a href="#contact" onclick="closeMobile()">Contact</a>
       <div class="mobile-ctas">
       </div>
@@ -3214,12 +3296,9 @@
         <div class="hero-slide">
           <div class="hero-two-col">
             <div class="hero-inner fi">
-              <div class="hero-eyebrow">In-Person Agentic AI Engineering Cohort</div>
-              <h1>Agentic AI Engineering Masterclass Cohort in Pune</h1>
-              <p class="sub">
-                A premium hands-on cohort for software engineers who want to build real-world AI applications, RAG
-                systems, AI agents, and deploy production-ready AI products using modern AI engineering practices.
-              </p>
+              <div class="hero-eyebrow">100% Hands-On · Weekend-Only · FDE Track</div>
+              <h1>Agentic AI Engineering &amp; FDE Cohort in Pune</h1>
+              <p class="sub">Software engineers, developers, fresh graduates with programming basics, and career changers who want to build real AI systems. You need basic programming knowledge; no prior AI or ML experience is required.</p>
               <div class="hero-ctas">
                 <a href="#contact" class="hero-cta-primary">
                   Apply for Upcoming Cohort
@@ -3235,7 +3314,7 @@
                   </svg>
                   Talk on WhatsApp
                 </a>
-                <a href="./ai-engineering-course.html" class="hero-cta-know-more">
+                <a href="/ai-engineering-course" class="hero-cta-know-more">
                   Know More
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <circle cx="12" cy="12" r="10" />
@@ -3244,14 +3323,15 @@
                 </a>
               </div>
               <div class="hero-trust">
-                <span>Weekend-friendly cohort</span>
+                <span>Weekend-only, 100% hands-on</span>
                 <span>Pune (Offline + Online)</span>
                 <span>Portfolio-grade capstone</span>
-                <span>Next batch: 21 November 2026</span>
+                <span>Next batch: 1 January 2027</span>
+                <span>★ 4.9 · 101 Google reviews</span>
               </div>
             </div>
             <div class="hero-img-col fi">
-              <img src="assets/ai_men.jpg" alt="AI Engineer building intelligent systems" loading="lazy" />
+              <img decoding="async" width="736" height="736" src="assets/ai_men.webp" alt="Engineer building agentic AI systems in a hands-on AI Engineering cohort in Pune" fetchpriority="high" />
             </div>
           </div>
           <div class="hero-slide-stats">
@@ -3269,75 +3349,6 @@
                 <div class="stat-l">Production Capstone</div>
               </div>
               <div class="stat">
-                <div class="stat-n"><span>30</span></div>
-                <div class="stat-l">Max Batch Size</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SLIDE 2: Java Full Stack Developer AI -->
-        <div class="hero-slide">
-          <div class="hero-two-col">
-            <div class="hero-inner fi">
-              <div class="hero-eyebrow">In-Person Java Full Stack Cohort</div>
-              <h1>
-                Become a Java Full Stack Developer
-                <span class="gradient">Powered by AI from Day One.</span>
-              </h1>
-              <p class="sub">
-                A comprehensive in-person program covering Java, Spring Boot, React, microservices, and AI integration —
-                designed to take you from fundamentals to a job-ready full stack engineer with real project experience.
-              </p>
-              <div class="hero-ctas">
-                <a href="#contact" class="hero-cta-primary">
-                  Apply for Upcoming Cohort
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </a>
-                <a href="https://wa.me/919156929220?text=Hi%2C%20I%27m%20interested%20in%20the%20Java%20Full%20Stack%20AI%20Program"
-                  class="hero-cta-wa" target="_blank">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                    <path
-                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                  </svg>
-                  Talk on WhatsApp
-                </a>
-                <a href="./java-full-stack-course.html" class="hero-cta-know-more">
-                  Know More
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="M12 16v-4M12 8h.01" />
-                  </svg>
-                </a>
-              </div>
-              <div class="hero-trust">
-                <span>Weekend-friendly cohort</span>
-                <span>Pune (Offline + Online)</span>
-                <span>End-to-end capstone project</span>
-                <span>Next batch: 17 October 2026</span>
-              </div>
-            </div>
-            <div class="hero-img-col fi">
-              <img src="assets/tiered_ai.jpg" alt="Java Full Stack Developer with AI skills" loading="lazy" />
-            </div>
-          </div>
-          <div class="hero-slide-stats">
-            <div class="hero-stats">
-              <div class="stat">
-                <div class="stat-n"><span>16</span></div>
-                <div class="stat-l">Weeks</div>
-              </div>
-              <div class="stat">
-                <div class="stat-n"><span>30</span></div>
-                <div class="stat-l">Hands-On Sessions</div>
-              </div>
-              <div class="stat">
-                <div class="stat-n"><span>1</span></div>
-                <div class="stat-l">Live Projects</div>
-              </div>
-              <div class="stat">
                 <div class="stat-n"><span>25</span></div>
                 <div class="stat-l">Max Batch Size</div>
               </div>
@@ -3345,15 +3356,15 @@
           </div>
         </div>
 
-        <!-- SLIDE 3: Career Switch / Career Upgrade -->
+        <!-- SLIDE 2: Career Switch / Career Upgrade -->
         <div class="hero-slide">
           <div class="hero-two-col">
             <div class="hero-inner fi">
               <div class="hero-eyebrow">Personal AI Career Mentorship</div>
-              <h1>
+              <h2 class="hero-title">
                 Looking for a Career Switch
                 <span class="gradient">or Career Upgrade?</span>
-              </h1>
+              </h2>
               <p class="sub">
                 Get a personalized roadmap built for you. Our AI-powered Career Guidance Platform combined with 1-on-1
                 Expert Mentorship helps you identify the fastest path to a better role, company, and salary.
@@ -3390,7 +3401,7 @@
                   </svg>
                   Talk on WhatsApp
                 </a>
-                <a href="./career-mentorship.html" class="hero-cta-know-more">
+                <a href="/career-mentorship" class="hero-cta-know-more">
                   Know More
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <circle cx="12" cy="12" r="10" />
@@ -3429,26 +3440,22 @@
           </div>
         </div>
 
-        <!-- SLIDE 4: Pune AI Builders Meetup -->
+        <!-- SLIDE 3: Pune AI Builders Meetup -->
         <div class="hero-slide">
           <div class="hero-two-col">
             <div class="hero-inner fi">
-              <div class="hero-eyebrow">Pune AI Builders &middot; Online + In-Person Meetup</div>
-              <h1>WTF is <span class="gradient">Jev?</span></h1>
+              <div class="hero-eyebrow">Pune AI Builders &middot; Past Meetup</div>
+              <h2 class="hero-title">WTF is <span class="gradient">Jev?</span></h2>
               <p class="sub">
-                Join Pune AI Builders on 10th October for a hands-on meetup &mdash; understand Jev from first principles
-                and learn what it really takes to build production AI systems, not just demos.
+                Our latest Pune AI Builders meetup (10 October 2026) broke down Jev from first principles and what it
+                really takes to build production AI systems, not just demos. The next meetup will be announced soon.
               </p>
               <div class="hero-ctas">
-                <a href="https://rzp.io/rzp/MLzJbgI" class="hero-cta-primary" target="_blank" rel="noopener"
-                  style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#4f8ef7,#a78bfa);color:white;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:800;font-size:0.9rem;">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="1" y="4" width="22" height="16" rx="2" />
-                    <line x1="1" y1="10" x2="23" y2="10" />
-                  </svg>
-                  Pay &#8377;999 &amp; Register
-                </a>
-                <a href="/workshops/jev-10th-october.html" class="hero-cta-know-more">
+                <span class="hero-cta-primary is-disabled" aria-disabled="true"
+                  style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#4f8ef7,#a78bfa);color:white;padding:13px 22px;border-radius:10px;font-weight:800;font-size:0.9rem;">
+                  Registration Closed &middot; Event Ended
+                </span>
+                <a href="/workshops/jev-10th-october" class="hero-cta-know-more">
                   Know More
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <circle cx="12" cy="12" r="10" />
@@ -3463,7 +3470,7 @@
               </div>
             </div>
             <div class="hero-img-col fi">
-              <img src="assets/meetup-1.jpg" alt="Pune AI Builders community at a past meetup" loading="lazy" />
+              <img decoding="async" width="1200" height="900" src="assets/meetup-1.webp" alt="Pune AI Builders community at a past meetup" loading="lazy" />
             </div>
           </div>
           <div class="hero-slide-stats">
@@ -3495,9 +3502,8 @@
         </button>
         <div class="hero-dots" id="heroDots">
           <button class="hero-dot active" data-slide="0" aria-label="AI Engineering"></button>
-          <button class="hero-dot" data-slide="1" aria-label="Java Full Stack AI"></button>
-          <button class="hero-dot" data-slide="2" aria-label="Career Switch"></button>
-          <button class="hero-dot" data-slide="3" aria-label="Pune AI Builders Meetup"></button>
+          <button class="hero-dot" data-slide="1" aria-label="Career Switch"></button>
+          <button class="hero-dot" data-slide="2" aria-label="Pune AI Builders Meetup"></button>
         </div>
         <button class="hero-arrow" id="heroNext" aria-label="Next program">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -4245,8 +4251,8 @@
     <section id="courses">
       <div class="fi container">
         <div class="section-label">Programs</div>
-        <h2 class="section-h">Two courses. <span class="hl">One mission.</span></h2>
-        <p class="section-p max-560">Choose the track that fits your goals — or talk to us about combining both.</p>
+        <h2 class="section-h">One flagship cohort. <span class="hl">100% hands-on.</span></h2>
+        <p class="section-p max-560">Weekend-only Agentic AI Engineering &amp; FDE training in Pune, built around live coding and a production capstone.</p>
       </div>
       <div class="courses-wrapper fi container">
 
@@ -4255,7 +4261,7 @@
           <div class="course-header">
             <div>
               <span class="course-badge badge-ai">Flagship Program</span>
-              <span class="course-badge badge-new">New Cohort · Starts 21 November 2026</span>
+              <span class="course-badge badge-new">New Cohort · Starts 1 January 2027</span>
             </div>
             <h3>Agentic AI Engineering Masterclass Cohort</h3>
             <p>Go from LLM basics to building and deploying production-style AI applications, RAG systems, and
@@ -4266,7 +4272,7 @@
               <span class="meta-chip">10-Week Weekend Program</span>
               <span class="meta-chip">In-Person / Online</span>
               <span class="meta-chip"><span class="icon">⏱️</span> 4–5 hrs/day</span>
-              <span class="meta-chip">~70% Hands-On</span>
+              <span class="meta-chip">100% Hands-On</span>
               <span class="meta-chip">₹40,000</span>
             </div>
             <ul class="course-outcomes">
@@ -4296,50 +4302,6 @@
           </div>
         </div>
 
-        <!-- JAVA FULL STACK -->
-        <div class="course-card">
-          <div class="course-header">
-            <div>
-              <span class="course-badge badge-java">Full Stack Track</span>
-            </div>
-            <h3>Java Full Stack Developer + AI</h3>
-            <p>A comprehensive program to become a job-ready Java full stack engineer — covering backend development,
-              REST APIs, React frontend, databases, and real project experience.</p>
-          </div>
-          <div class="course-body">
-            <div class="course-meta-row">
-              <span class="meta-chip">Flexible Duration</span>
-              <span class="meta-chip">In-Person / Online</span>
-              <span class="meta-chip">Job-Ready Focus</span>
-              <span class="meta-chip">Project-Based</span>
-              <span class="meta-chip">₹30,000</span>
-            </div>
-            <ul class="course-outcomes">
-              <li>Core Java, OOP, Collections, Streams, and modern Java features</li>
-              <li>Spring Boot, REST APIs, microservices, and database integration</li>
-              <li>React.js frontend — components, hooks, state management, API calls</li>
-              <li>MySQL / PostgreSQL — schema design, queries, JPA / Hibernate ORM</li>
-              <li>Git, Maven, Docker basics, and deployment fundamentals</li>
-              <li>Build 1 large real full-stack projects for your portfolio</li>
-            </ul>
-            <div class="course-ctas">
-              <a href="https://rzp.io/rzp/B97h1jRK" class="cta-main" target="_blank">
-                Enroll Now
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-              </a>
-              <a href="https://wa.me/919156929220?text=Hi%2C%20I%27m%20interested%20in%20the%20Java%20Full%20Stack%20course"
-                class="cta-wa" target="_blank">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                  <path
-                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                </svg>
-                WhatsApp
-              </a>
-            </div>
-          </div>
-        </div>
 
       </div>
     </section>
@@ -4388,7 +4350,7 @@
                 <span class="who-skill-tag">Evals &amp; Tracing</span>
               </div>
               <div class="who-action-row">
-                <a href="/ai-engineering-course.html" class="who-explore-link">
+                <a href="/ai-engineering-course" class="who-explore-link">
                   <span>Explore Course</span>
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -4445,7 +4407,7 @@
                 <span class="who-skill-tag">FastAPI</span>
               </div>
               <div class="who-action-row">
-                <a href="/ai-engineering-course.html" class="who-explore-link">
+                <a href="/ai-engineering-course" class="who-explore-link">
                   <span>Explore Course</span>
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -4501,7 +4463,7 @@
                 <span class="who-skill-tag">Observability</span>
               </div>
               <div class="who-action-row">
-                <a href="/ai-engineering-course.html" class="who-explore-link">
+                <a href="/ai-engineering-course" class="who-explore-link">
                   <span>Explore Course</span>
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -4593,23 +4555,79 @@
     <section id="testimonials" style="background:var(--bg2);border-top:1px solid var(--border);">
       <div class="tc fi container">
         <div class="section-label">Testimonials</div>
-        <h2 class="section-h">Real Cohorts. <span class="hl">Real Sessions.</span></h2>
-        <p class="section-p max-560 mx-auto">A look inside our live, in-person cohort sessions at Hinjawadi, Pune — full
-          rooms, hands-on laptops, no passive lectures.</p>
+        <h2 class="section-h">Real learners. <span class="hl">Real reviews.</span></h2>
+        <p class="section-p max-560 mx-auto">Rated 4.9/5 from 101 Google reviews by engineers who took our 100%
+          hands-on, weekend-only Agentic AI Engineering cohort in Hinjawadi, Pune.</p>
+      </div>
+      <div class="rr-reviews container fi">
+        <a class="rr-rating-badge" href="https://www.google.com/maps?cid=13482131705189840799" target="_blank" rel="noopener"
+          aria-label="Rated 4.9 out of 5 from 101 Google reviews. Read all reviews on Google">
+          <span class="rr-rating-score">4.9</span>
+          <span class="rr-rating-body"><span class="rr-review-stars" aria-hidden="true">★★★★★</span>
+            <span>from <strong>101 Google reviews</strong></span></span>
+          <span class="rr-rating-cta">Read all on Google →</span>
+        </a>
+        <div class="rr-review-grid">
+        <figure class="rr-review">
+          <div class="rr-review-head">
+            <span class="rr-review-avatar" aria-hidden="true">S</span>
+            <figcaption><strong>Shreta Sathe</strong><span>Google review · <time datetime="2026-12">December 2026</time></span></figcaption>
+            <span class="rr-review-g" aria-hidden="true">G</span>
+          </div>
+          <div class="rr-review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote><p>It was a very great experience attending these Agentic AI sessions and that too in person. These were never classes but discussions. We have had so many wonderful discussions, production related obstacles and how we came overcome using the knowledge we have gained. Sir had made things so simple for us to understand and eventually implement them in our use cases. Also additionally, our batch had people from different seniority levels working into different domains which had helped to improve my thought process overall. I would highly recommend this cource to anybody who is curious about AI.</p></blockquote>
+        </figure>
+        <figure class="rr-review">
+          <div class="rr-review-head">
+            <span class="rr-review-avatar" aria-hidden="true">P</span>
+            <figcaption><strong>Pratik Wagh</strong><span>Google review · <time datetime="2026-11">November 2026</time></span></figcaption>
+            <span class="rr-review-g" aria-hidden="true">G</span>
+          </div>
+          <div class="rr-review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote><p>My experience with the Rebind Rise AI cohort course has been truly transformative! Coming from a legacy technology stack, I initially had concerns about how quickly I would be able to adapt to Python and modern AI technologies. However, Mahadev's step-by-step teaching approach made the entire learning journey extremely comfortable, practical, and engaging. He helped me build confidence in working with Python and AI concepts through extensive hands-on learning, rather than focusing only on theory. One of the biggest highlights of the program was that we didn't just learn AI concepts—we learned how to build production-grade AI applications. Mahadev explained and demonstrated technologies such as RAG, MCP, AI Agents, Agentic AI, and AI orchestration, taking us from the fundamentals all the way to real-world implementation. What made this training especially valuable for me was the direct impact on my current project. With Mahadev's guidance and the knowledge gained through the course, I was able to develop an AI-powered application that is now helping 75+ team members and saving approximately one hour of effort per person every day.</p></blockquote>
+        </figure>
+        <figure class="rr-review">
+          <div class="rr-review-head">
+            <span class="rr-review-avatar" aria-hidden="true">Y</span>
+            <figcaption><strong>Yash Nigam</strong><span>Google review · <time datetime="2026-12">December 2026</time></span></figcaption>
+            <span class="rr-review-g" aria-hidden="true">G</span>
+          </div>
+          <div class="rr-review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote><p>I completed the AI course from rebind rise and found it really helpful. Mahadev teaches all the concepts by deep diving into the code, and goes into detail explaining it. His knowledge is up to date and can easily explain complex topics. This course is a great first step towards learning and building AI. Would definitely recommend anyone starting in AI to go through this course.</p></blockquote>
+        </figure>
+        <figure class="rr-review">
+          <div class="rr-review-head">
+            <span class="rr-review-avatar" aria-hidden="true">A</span>
+            <figcaption><strong>Anup Wadhekar</strong><span>Google review · <time datetime="2026-11">November 2026</time></span></figcaption>
+            <span class="rr-review-g" aria-hidden="true">G</span>
+          </div>
+          <div class="rr-review-stars" role="img" aria-label="4 out of 5 stars">★★★★<span class="rr-star-off">★</span></div>
+          <blockquote><p>I had a great learning experience attending the 'Agentic AI Engineering bootcamp' course at this institute. The instructor is very knowledgeable and, most importantly, focuses more on practical implementation rather than just theory. The course included deep and healthy discussions around real-life problems, which made the concepts much easier to understand and relate to actual industry scenarios. The hands-on approach helped me understand how Agentic AI works in real applications and gave me the confidence to design and build Agentic AI applications myself. Overall, it was a very practical and valuable learning experience. I would definitely recommend this course to anyone who wants to gain hands-on knowledge and understand how Agentic AI can be applied to real-world problems.</p></blockquote>
+        </figure>
+        <figure class="rr-review">
+          <div class="rr-review-head">
+            <span class="rr-review-avatar" aria-hidden="true">V</span>
+            <figcaption><strong>Vaibhav Gaikwad</strong><span>Google review · <time datetime="2026-11">November 2026</time></span></figcaption>
+            <span class="rr-review-g" aria-hidden="true">G</span>
+          </div>
+          <div class="rr-review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote><p>I have a really good experience this is the right place I would suggest to join if you want to do 100% hands-on learning</p></blockquote>
+        </figure>
+        </div>
       </div>
       <div class="testi-grid fi container">
         <div class="testi-item">
-          <img src="assets/testimonial-1.jpg" alt="RebindRise AI Engineering cohort in session at Hinjawadi, Pune"
+          <img decoding="async" width="1200" height="900" src="assets/testimonial-1.webp" alt="RebindRise AI Engineering cohort in session at Hinjawadi, Pune"
             loading="lazy" />
           <div class="testi-cap">Live cohort session</div>
         </div>
         <div class="testi-item">
-          <img src="assets/testimonial-2.jpg" alt="Students attending a RebindRise AI Engineering cohort session"
+          <img decoding="async" width="1200" height="900" src="assets/testimonial-2.webp" alt="Students attending a RebindRise AI Engineering cohort session"
             loading="lazy" />
           <div class="testi-cap">Hands-on classroom learning</div>
         </div>
         <div class="testi-item">
-          <img src="assets/testimonial-3.jpg" alt="Full cohort room during a RebindRise AI Engineering session"
+          <img decoding="async" width="1200" height="900" src="assets/testimonial-3.webp" alt="Full cohort room during a RebindRise AI Engineering session"
             loading="lazy" />
           <div class="testi-cap">Full house, every cohort</div>
         </div>
@@ -4687,9 +4705,7 @@
             </div>
           </div>
           <div style="border-radius:12px;overflow:hidden;border:1px solid var(--border);margin-top:8px;">
-            <iframe src="https://maps.google.com/maps?q=Suratwala+Mark+Plazzo+Hinjawadi+Pune+Maharashtra&output=embed"
-              width="100%" height="220" style="border:0;display:block;" allowfullscreen="" loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade" title="RebindRise Location"></iframe>
+            <a class="rr-map-link" href="https://www.google.com/maps?cid=13482131705189840799" target="_blank" rel="noopener" style="height:220px" aria-label="Open RebindRise location in Google Maps"><span class="rr-map-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="rr-map-text"><strong>Suratwala Mark Plazzo, Hinjawadi</strong><small>Open in Google Maps →</small></span></a>
           </div>
         </div>
 
@@ -4719,7 +4735,6 @@
               <select id="course" name="course">
                 <option value="">— Select a program —</option>
                 <option>Agentic AI: AI Engineering Cohort</option>
-                <option>Java Full Stack Developer</option>
                 <option>Not sure — need guidance</option>
               </select>
             </div>
@@ -4763,23 +4778,36 @@
           style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;cursor:pointer;">
           <summary
             style="font-weight:700;font-size:0.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            What is the best Artificial Intelligence course in Pune? <span
+            Is the RebindRise AI Engineering course 100% hands-on? <span
               style="color:var(--blue);font-size:1.2rem;flex-shrink:0;">+</span></summary>
-          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">Rebind Rise offers a
-            comprehensive Artificial Intelligence course in Pune covering Generative AI, Machine Learning, Prompt
-            Engineering, and real-world AI applications. The program is designed to help students build practical skills
-            and industry-ready expertise.</p>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">Yes. Every session is live coding: you write, debug and ship code in class instead of watching slides. Over 10 weeks you build RAG pipelines, tool-calling agents and multi-agent systems, and finish with a production-deployed capstone project.</p>
         </details>
 
         <details
           style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;cursor:pointer;">
           <summary
             style="font-weight:700;font-size:0.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Do you offer Full Stack Development training in Pune? <span
+            Is the AI Engineering cohort weekend-only? <span
               style="color:var(--blue);font-size:1.2rem;flex-shrink:0;">+</span></summary>
-          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">Yes, Rebind Rise provides
-            Full Stack Development training in Pune with hands-on projects and practical learning. Students gain
-            experience in front-end and back-end technologies to prepare for real-world software development roles.</p>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">Yes. Classes run only on Saturdays and Sundays (4–5 hours a day) at our Hinjawadi, Pune centre, so working engineers can upskill without leaving their job. Online access is available if you miss a session.</p>
+        </details>
+
+        <details
+          style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;cursor:pointer;">
+          <summary
+            style="font-weight:700;font-size:0.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            What is an FDE (Forward Deployed Engineer) course? <span
+              style="color:var(--blue);font-size:1.2rem;flex-shrink:0;">+</span></summary>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">A Forward Deployed Engineer (FDE) builds and deploys AI systems directly with customers and business teams, turning LLMs, RAG and AI agents into working products. The RebindRise Agentic AI Engineering cohort trains these FDE skills hands-on: integrating real data and tools, building agents, and deploying production AI end to end.</p>
+        </details>
+
+        <details
+          style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;cursor:pointer;">
+          <summary
+            style="font-weight:700;font-size:0.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+            What is the best Artificial Intelligence course in Pune? <span
+              style="color:var(--blue);font-size:1.2rem;flex-shrink:0;">+</span></summary>
+          <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">If you want to build, not just use, AI, choose a course that is 100% hands-on. RebindRise's Agentic AI Engineering &amp; FDE cohort in Hinjawadi, Pune is weekend-only and fully live-coding: you build RAG systems, tool-calling AI agents and multi-agent workflows, and deploy a production AI capstone, in small batches with direct mentor support.</p>
         </details>
 
         <details
@@ -4809,7 +4837,7 @@
           style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;cursor:pointer;">
           <summary
             style="font-weight:700;font-size:0.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
-            Who can join the AI and Full Stack Development courses? <span
+            Who can join the AI Engineering cohort? <span
               style="color:var(--blue);font-size:1.2rem;flex-shrink:0;">+</span></summary>
           <p style="margin-top:12px;font-size:0.875rem;color:var(--muted);line-height:1.7;">Our courses are suitable for
             students, fresh graduates, working professionals, and career changers who want to build skills in Artificial
@@ -4835,10 +4863,10 @@
   <footer>
     <div class="footer-top container">
       <div class="footer-brand">
-        <a href="/index.html"><img src="/assets/main_logo.png"
+        <a href="/"><img decoding="async" width="500" height="80" src="/assets/main_logo.webp"
             style="height:48px;width:auto;display:block;margin-bottom:16px;" alt="RebindRise" /></a>
-        <p>A premium in-person cohort for software engineers who want to build real-world AI applications and ship
-          production-ready AI systems.</p>
+        <p>100% hands-on, weekend-only Agentic AI Engineering &amp; FDE cohort in Pune for software engineers who want to
+          build real-world AI applications and ship production-ready AI systems.</p>
         <div class="footer-contact">
           <div class="footer-contact-row">
             <span class="footer-contact-icon" style="display:flex;align-items:center;"><svg width="13" height="13"
@@ -4870,16 +4898,13 @@
           </div>
         </div>
         <div style="border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-top:20px;max-width:280px;">
-          <iframe src="https://maps.google.com/maps?q=Suratwala+Mark+Plazzo+Hinjawadi+Pune+Maharashtra&output=embed"
-            width="100%" height="150" style="border:0;display:block;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade" title="RebindRise Location Map"></iframe>
+          <a class="rr-map-link" href="https://www.google.com/maps?cid=13482131705189840799" target="_blank" rel="noopener" style="height:150px" aria-label="Open RebindRise location in Google Maps"><span class="rr-map-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="rr-map-text"><strong>Suratwala Mark Plazzo, Hinjawadi</strong><small>Open in Google Maps →</small></span></a>
         </div>
       </div>
       <div class="footer-col">
         <h3>Programs</h3>
         <ul>
-          <li><a href="/ai-engineering-course.html">Agentic AI Cohort</a></li>
-          <li><a href="/java-full-stack-course.html">Java Full Stack</a></li>
+          <li><a href="/ai-engineering-course">Agentic AI Cohort</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -4888,7 +4913,7 @@
           <li><a href="#courses">Our Courses</a></li>
           <li><a href="#who">Who Should Join</a></li>
           <li><a href="#diff">Why RebindRise</a></li>
-          <li><a href="/workshops/jev-10th-october.html">Online Meetup</a></li>
+          <li><a href="/workshops/jev-10th-october">Online Meetup</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact Us</a></li>
         </ul>
@@ -4904,7 +4929,7 @@
     </div>
     <div class="footer-bottom container">
       <div>
-        <p>© 2026 RebindRise. All rights reserved. &nbsp;·&nbsp; <a href="/privacy-policy.html"
+        <p>© 2026 RebindRise. All rights reserved. &nbsp;·&nbsp; <a href="/privacy-policy"
             style="color:var(--muted2);text-decoration:none;font-size:0.8rem;"
             onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--muted2)'">Privacy
             Policy</a></p>
@@ -4979,7 +5004,7 @@
     (function () {
       const slider = document.getElementById('heroSlider');
       const dots = document.querySelectorAll('#heroDots .hero-dot');
-      const total = 4;
+      const total = slider.children.length;
       let current = 0;
       let autoTimer = null;
 
@@ -5124,7 +5149,7 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(data)
         });
-        window.location.href = './thank-you.html';
+        window.location.href = '/thank-you';
       } catch (_) {
         btn.textContent = 'Failed to send — please try WhatsApp';
         btn.disabled = false;

@@ -3,11 +3,11 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const path = window.location.pathname;
-  const page = path.split("/").pop() || "index.html";
-  const isHome = page === "index.html" || page === "";
-  const home = window.location.protocol === "file:" ? "./index.html" : "/index.html";
+  const page = (path.split("/").pop() || "index").replace(/\.html$/, "") || "index";
+  const isHome = page === "index" && !path.includes("/workshops/");
+  const home = "/";
   document.body.classList.add("rr-site");
-  document.body.dataset.page = page.replace(".html", "");
+  document.body.dataset.page = page;
 
   const icon = (name) => {
     const paths = {
@@ -32,13 +32,13 @@
   };
 
   const href = (hash) => isHome ? hash : home + hash;
-  const currentCourse = page === "ai-engineering-course.html" || page === "java-full-stack-course.html";
+  const currentCourse = page === "ai-engineering-course";
   const topbar = document.createElement("header");
   topbar.className = "rr-topbar";
   topbar.innerHTML = `
     <div class="rr-nav-shell">
       <a class="rr-nav-brand" href="${home}" title="Rebind Rise" aria-label="Rebind Rise home">
-        <img src="/assets/main_logo.png" alt="Rebind Rise — Learn. Build. Lead with AI.">
+        <img decoding="async" width="500" height="80" src="/assets/main_logo.webp" alt="Rebind Rise — Learn. Build. Lead with AI.">
       </a>
       <nav class="rr-primary-nav" aria-label="Primary navigation">
         <a data-nav="hero" href="${href("#hero")}"><span>Home</span></a>
@@ -46,12 +46,11 @@
         <div class="rr-nav-dropdown ${currentCourse ? "is-current" : ""}">
           <button type="button" aria-expanded="false"><span>Courses</span>${icon("chevron")}</button>
           <div class="rr-nav-menu">
-            <a class="${page === "ai-engineering-course.html" ? "is-active" : ""}" href="/ai-engineering-course.html">${icon("ai")}<span><strong>Agentic AI Engineering</strong><small>Build production AI systems</small></span></a>
-            <a class="${page === "java-full-stack-course.html" ? "is-active" : ""}" href="/java-full-stack-course.html">${icon("code")}<span><strong>Java Full Stack</strong><small>Spring Boot, React and AI</small></span></a>
+            <a class="${page === "ai-engineering-course" ? "is-active" : ""}" href="/ai-engineering-course">${icon("ai")}<span><strong>Agentic AI Engineering</strong><small>Build production AI systems</small></span></a>
           </div>
         </div>
-        <a class="${page === "career-mentorship.html" ? "is-active" : ""}" href="/career-mentorship.html"><span>Mentorship</span></a>
-        <a data-nav="events" class="${path.includes("/workshops/") ? "is-active" : ""}" href="${isHome ? "#events" : "/workshops/jev-10th-october.html"}"><span>Events</span></a>
+        <a class="${page === "career-mentorship" ? "is-active" : ""}" href="/career-mentorship"><span>Mentorship</span></a>
+        <a data-nav="events" class="${path.includes("/workshops/") ? "is-active" : ""}" href="${isHome ? "#events" : "/workshops/jev-10th-october"}"><span>Events</span></a>
         <a data-nav="testimonials" href="${href("#testimonials")}"><span>Stories</span></a>
         <a data-nav="contact" href="${href("#contact")}"><span>Contact</span></a>
       </nav>
@@ -65,11 +64,10 @@
         <a href="${href("#build")}">${icon("about")}<span>About Us</span></a>
         <button class="rr-mobile-course-toggle" type="button" aria-expanded="false">${icon("courses")}<span>Courses</span>${icon("chevron")}</button>
         <div class="rr-mobile-course-menu">
-          <a href="/ai-engineering-course.html">${icon("ai")}<span>Agentic AI Engineering</span></a>
-          <a href="/java-full-stack-course.html">${icon("code")}<span>Java Full Stack</span></a>
+          <a href="/ai-engineering-course">${icon("ai")}<span>Agentic AI Engineering</span></a>
         </div>
-        <a href="/career-mentorship.html">${icon("career")}<span>Career Mentorship</span></a>
-        <a href="${isHome ? "#events" : "/workshops/jev-10th-october.html"}">${icon("events")}<span>Meetups & Events</span></a>
+        <a href="/career-mentorship">${icon("career")}<span>Career Mentorship</span></a>
+        <a href="${isHome ? "#events" : "/workshops/jev-10th-october"}">${icon("events")}<span>Meetups & Events</span></a>
         <a href="${href("#testimonials")}">${icon("stories")}<span>Testimonials</span></a>
         <a href="${href("#contact")}">${icon("contact")}<span>Contact</span></a>
       </div>
@@ -91,9 +89,9 @@
     const isHomePage =
       cleanPath === "" ||
       cleanPath === "/" ||
-      cleanPath === "/index.html" ||
-      cleanPath.endsWith("/index.html") ||
-      cleanPath.endsWith("index.html");
+      cleanPath === "/" ||
+      cleanPath.endsWith("/") ||
+      cleanPath.endsWith("/");
     // Close mobile drawer if open
     document.body.classList.remove("rr-menu-open");
     const menuBtn = topbar.querySelector(".rr-menu-button");
@@ -294,21 +292,21 @@
         </div>
 
         <div class="rr-carousel-wrapper">
-          <div class="rr-event-track" tabindex="0" role="region" aria-label="Upcoming Events">
+          <div class="rr-event-track" tabindex="0" role="region" aria-label="Meetups and programs">
             <!-- 1. WTF is Jev? -->
             <article class="rr-event-card is-active" data-index="0">
               <div class="rr-card-visual">
                 <span class="rr-badge-tag">Hands-on</span>
-                <a href="/workshops/jev-10th-october.html" tabindex="-1" aria-label="WTF is Jev? event details">
+                <a href="/workshops/jev-10th-october" tabindex="-1" aria-label="WTF is Jev? event details">
                   <img src="/assets/event-jev.svg" alt="WTF is Jev? Understanding Jev and building production AI systems" loading="lazy">
                 </a>
               </div>
               <div class="rr-card-content">
                 <div class="rr-card-meta">
                   <span class="rr-meta-date">${icon("events")} 10 October 2026 · 10:00 AM</span>
-                  <span class="rr-meta-pill rr-pill-price">&#8377;999 / Seat</span>
+                  <span class="rr-meta-pill rr-pill-price">Event Ended</span>
                 </div>
-                <h3 class="rr-card-title"><a href="/workshops/jev-10th-october.html">WTF is Jev?</a></h3>
+                <h3 class="rr-card-title"><a href="/workshops/jev-10th-october">WTF is Jev?</a></h3>
                 <p class="rr-card-desc">A hands-on meetup to understand Jev and build production AI systems from first principles.</p>
                 <div class="rr-card-specs">
                   <div class="rr-spec-item">
@@ -321,7 +319,7 @@
                   </div>
                 </div>
                 <div class="rr-card-actions">
-                  <a href="/workshops/jev-10th-october.html" class="rr-card-cta">
+                  <a href="/workshops/jev-10th-october" class="rr-card-cta">
                     <span>View Event</span>
                     ${icon("arrow")}
                   </a>
@@ -333,7 +331,7 @@
             <article class="rr-event-card" data-index="1">
               <div class="rr-card-visual">
                 <span class="rr-badge-tag">Live-Coding</span>
-                <a href="/workshops/voiceagent-26th-september.html" tabindex="-1" aria-label="Build Your First Voice Agent event details">
+                <a href="/workshops/voiceagent-26th-september" tabindex="-1" aria-label="Build Your First Voice Agent event details">
                   <img src="/assets/event-voiceagent.svg" alt="Build Your First Voice Agent meetup" loading="lazy">
                 </a>
               </div>
@@ -342,7 +340,7 @@
                   <span class="rr-meta-date">${icon("events")} 26 September 2026 · 10:30 AM</span>
                   <span class="rr-meta-pill rr-pill-free">Free Meetup</span>
                 </div>
-                <h3 class="rr-card-title"><a href="/workshops/voiceagent-26th-september.html">Build Your First Voice Agent</a></h3>
+                <h3 class="rr-card-title"><a href="/workshops/voiceagent-26th-september">Build Your First Voice Agent</a></h3>
                 <p class="rr-card-desc">A hands-on, live-coding meetup for real-time AI voice experiences using LiveKit, WebRTC, and sub-500ms audio streaming.</p>
                 <div class="rr-card-specs">
                   <div class="rr-spec-item">
@@ -355,7 +353,7 @@
                   </div>
                 </div>
                 <div class="rr-card-actions">
-                  <a href="/workshops/voiceagent-26th-september.html" class="rr-card-cta">
+                  <a href="/workshops/voiceagent-26th-september" class="rr-card-cta">
                     <span>View Event</span>
                     ${icon("arrow")}
                   </a>
@@ -367,7 +365,7 @@
             <article class="rr-event-card" data-index="2">
               <div class="rr-card-visual">
                 <span class="rr-badge-tag">Workshop</span>
-                <a href="/workshops/mcpserver-11th-july.html" tabindex="-1" aria-label="Build Your First MCP Server event details">
+                <a href="/workshops/mcpserver-11th-july" tabindex="-1" aria-label="Build Your First MCP Server event details">
                   <img src="/assets/event-mcpserver.svg" alt="Build Your First MCP Server workshop" loading="lazy">
                 </a>
               </div>
@@ -376,7 +374,7 @@
                   <span class="rr-meta-date">${icon("events")} 11 July 2026 · 11:00 AM IST</span>
                   <span class="rr-meta-pill rr-pill-free">Free Meetup</span>
                 </div>
-                <h3 class="rr-card-title"><a href="/workshops/mcpserver-11th-july.html">Build Your First MCP Server</a></h3>
+                <h3 class="rr-card-title"><a href="/workshops/mcpserver-11th-july">Build Your First MCP Server</a></h3>
                 <p class="rr-card-desc">A hands-on workshop building Model Context Protocol servers with Python and FastMCP to connect tools with AI agents.</p>
                 <div class="rr-card-specs">
                   <div class="rr-spec-item">
@@ -389,7 +387,7 @@
                   </div>
                 </div>
                 <div class="rr-card-actions">
-                  <a href="/workshops/mcpserver-11th-july.html" class="rr-card-cta">
+                  <a href="/workshops/mcpserver-11th-july" class="rr-card-cta">
                     <span>View Event</span>
                     ${icon("arrow")}
                   </a>
@@ -401,7 +399,7 @@
             <article class="rr-event-card" data-index="3">
               <div class="rr-card-visual">
                 <span class="rr-badge-tag">Flagship Cohort</span>
-                <a href="/ai-engineering-course.html" tabindex="-1" aria-label="Master AI Engineering cohort details">
+                <a href="/ai-engineering-course" tabindex="-1" aria-label="Master AI Engineering cohort details">
                   <img src="/assets/event-bootcamp.svg" alt="Master AI Engineering and Build Production AI Systems" loading="lazy">
                 </a>
               </div>
@@ -410,7 +408,7 @@
                   <span class="rr-meta-date">${icon("career")} 10 Weeks · Weekend Cohort</span>
                   <span class="rr-meta-pill rr-pill-batch">Max 25 Seats</span>
                 </div>
-                <h3 class="rr-card-title"><a href="/ai-engineering-course.html">Master AI Engineering</a></h3>
+                <h3 class="rr-card-title"><a href="/ai-engineering-course">Master AI Engineering</a></h3>
                 <p class="rr-card-desc">A comprehensive in-person program covering RAG systems, multi-agent reasoning, tool calling, and production deployment.</p>
                 <div class="rr-card-specs">
                   <div class="rr-spec-item">
@@ -423,7 +421,7 @@
                   </div>
                 </div>
                 <div class="rr-card-actions">
-                  <a href="/ai-engineering-course.html" class="rr-card-cta">
+                  <a href="/ai-engineering-course" class="rr-card-cta">
                     <span>Explore Curriculum</span>
                     ${icon("arrow")}
                   </a>
