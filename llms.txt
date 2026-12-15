@@ -19,7 +19,7 @@ RebindRise is a brand of Mutex Software Innovations Private Limited.
 ## Key facts
 
 - Format: 100% hands-on, live coding in every session
-- Schedule: weekends only, Saturday and Sunday, 4–5 hours per day
+- Schedule: weekends only, one ~4-hour hands-on session every Saturday or Sunday; 10 sessions over about 2.5 months (~40 hours)
 - Mode: in person in Hinjawadi, Pune, with online access so learners never fall behind
 - Batch size: maximum 25 students per cohort
 - Prerequisites: basic programming knowledge; no prior AI/ML experience needed
@@ -52,7 +52,7 @@ Q: What is an FDE (Forward Deployed Engineer) course?
 A: A Forward Deployed Engineer builds and deploys AI systems directly with customers and business teams. RebindRise's FDE track teaches these skills hands-on: integrating real data and tools, building agents, and deploying production AI end to end.
 
 Q: Is the course weekend-only? Can I join while working full-time?
-A: Yes. Sessions run only on Saturday and Sunday, designed for working professionals.
+A: Yes. One 4-hour hands-on session every weekend (Saturday or Sunday), 10 sessions over about 2.5 months, designed for working professionals.
 
 Q: Is it online or in person?
 A: Primarily in person in Hinjawadi, Pune, with online access for missed sessions.
