@@ -4842,9 +4842,10 @@ body.rr-site > .mobile-menu {
 /* Hero carousel main heading ONLY (4 slide <h1>s inside #heroSlider). Does not affect any other heading. */
 #heroSlider .hero-slide .hero-inner h1,
 #heroSlider .hero-slide .hero-inner h2.hero-title {
-  font-family: "RR Hero Heading", "Poppins", "Inter", sans-serif !important;
-  font-weight: 600 !important;
-  letter-spacing: -0.01em !important;
+  font-family: "Manrope", "Inter", sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.04 !important;
 }
 
 /* Poppins descenders are deeper than Inter's; extend the gradient paint area so p/g/y are not clipped (net layout unchanged). */
@@ -5352,3 +5353,103 @@ body.rr-workshop #hero .hero-ctas {
 @media (max-width: 860px) { .rr-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 @media (max-width: 560px) { .rr-why-grid { grid-template-columns: 1fr !important; } }
 .rr-gold { color: #f5b301; }
+
+/* Hero slider headings: Manrope at a calmer size so they sit in 2-3 lines */
+#heroSlider .hero-slide .hero-inner h1,
+#heroSlider .hero-slide .hero-inner h2.hero-title {
+  font-size: clamp(2.3rem, 4.4vw, 4rem) !important;
+  max-width: 760px !important;
+  text-wrap: balance;
+}
+#heroSlider .hero-slide .hero-inner h1,
+#heroSlider .hero-slide .hero-inner h2.hero-title { margin-bottom: 22px !important; }
+
+/* Hero slider: size to content instead of forcing a full screen. Slides share the
+   tallest slide's height (flex stretch), and shorter ones centre their content. */
+#hero.rr-immersive-hero {
+  min-height: 0 !important;
+  padding-block: clamp(28px, 4vw, 56px) clamp(56px, 6vw, 80px) !important;
+}
+.rr-immersive-hero .hero-slider,
+.rr-immersive-hero .hero-slide {
+  min-height: 0 !important;
+}
+.rr-immersive-hero .hero-slide {
+  justify-content: center !important;
+}
+
+/* Career slide: pillars fill the right column (this slide has no photo) */
+.rr-immersive-hero .rr-career-col .career-pillars {
+  grid-template-columns: 1fr !important;
+  gap: 12px !important;
+  max-width: 380px !important;
+  margin: 0 !important;
+}
+.rr-immersive-hero .rr-career-col .career-pillar {
+  display: grid !important;
+  grid-template-columns: 52px 1fr !important;
+  grid-template-rows: auto auto !important;
+  column-gap: 14px !important;
+  align-items: center !important;
+  text-align: left !important;
+  padding: 16px 18px !important;
+  border-radius: 14px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(6px);
+}
+.rr-immersive-hero .rr-career-col .career-pillar-icon {
+  grid-row: 1 / 3 !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 12px !important;
+  background: rgba(130, 174, 255, 0.16) !important;
+  font-size: 1.1rem !important;
+  margin: 0 !important;
+}
+.rr-immersive-hero .rr-career-col .career-pillar-title { font-size: 0.85rem !important; }
+.rr-immersive-hero .rr-career-col .career-pillar-sub { font-size: 0.8rem !important; margin-top: 4px !important; }
+
+/* Floating "01 AGENT SYSTEM" / "02 PRODUCTION CODE" labels overlapped the stats row */
+.rr-immersive-hero .rr-system-card { display: none !important; }
+.rr-immersive-hero .rr-career-col::after { content: none !important; display: none !important; }
+/* Less dead space between the stats row and the slider arrows */
+.rr-immersive-hero .hero-slide { padding-bottom: 8px !important; }
+#hero.rr-immersive-hero { padding-bottom: 60px !important; }
+@media (max-width: 760px) {
+  /* Trust pills wrap side by side instead of one full-width row each */
+  .rr-immersive-hero .hero-trust {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+  .rr-immersive-hero .hero-trust span {
+    width: auto !important;
+    flex: 0 0 auto !important;
+    padding: 7px 12px !important;
+    font-size: 0.78rem !important;
+  }
+}
+@media (max-width: 760px) {
+  /* AI slide: keep the two pills that add new info (batch date, rating) on small screens */
+  #heroSlider .hero-slide:first-child .hero-trust span:nth-child(-n+3) { display: none !important; }
+}
+@media (max-width: 760px) {
+  /* Each slide keeps its own height; JS sizes the slider to the active one */
+  .rr-immersive-hero .hero-slider { align-items: flex-start !important; transition: transform 0.7s cubic-bezier(0.77, 0, 0.18, 1), height .4s ease !important; }
+}
+
+/* Meetup page heroes: calmer heading (was 86px over 5 lines, touching the intro) */
+body.rr-workshop #hero h1 {
+  font-size: clamp(2.3rem, 4.6vw, 4.2rem) !important;
+  line-height: 1.06 !important;
+  letter-spacing: -0.03em !important;
+  max-width: 980px !important;
+  margin-bottom: 22px !important;
+  text-wrap: balance;
+}
+body.rr-workshop #hero .meta-row { margin-top: 22px !important; }
