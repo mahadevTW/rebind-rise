@@ -123,7 +123,7 @@ summary:focus-visible,
 }
 
 section {
-  padding-block: clamp(76px, 9vw, 128px) !important;
+  padding-block: clamp(56px, 6vw, 88px) !important;
   border-color: var(--line) !important;
   position: relative;
 }
@@ -1127,7 +1127,7 @@ body > .card {
   }
 
   section {
-    padding-block: 72px !important;
+    padding-block: 52px !important;
   }
 
   .nav-inner {
@@ -5245,7 +5245,10 @@ body.rr-site > .mobile-menu {
 .rr-rating-badge:hover .rr-rating-cta { text-decoration: underline; }
 .rr-review-stars { color: #f5b301; letter-spacing: 2px; font-size: 1rem; line-height: 1; }
 .rr-star-off { color: #d5dbe5; }
-.rr-review-grid { columns: 3 300px; column-gap: 20px; }
+.rr-review-grid {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 20px;
+}
+.rr-review-grid > .rr-review { flex: 0 1 calc((100% - 40px) / 3); min-width: 280px; display: flex; flex-direction: column; }
 .rr-review {
   break-inside: avoid;
   margin: 0 0 20px;
@@ -5270,8 +5273,28 @@ body.rr-site > .mobile-menu {
   display: inline-flex; align-items: center; justify-content: center;
   font: 700 0.8rem/1 Arial, sans-serif; color: #4285f4;
 }
+.rr-review-g { border: 0; width: 22px; height: 22px; }
+.rr-review-g svg { display: block; width: 20px; height: 20px; }
+.rr-rating-g { display: inline-flex; flex-shrink: 0; }
 .rr-review blockquote { margin: 12px 0 0; }
-.rr-review blockquote p { color: var(--text); font-size: 0.9rem; line-height: 1.7; margin: 0; }
+.rr-review blockquote p {
+  color: var(--text); font-size: 0.9rem; line-height: 1.7; margin: 0;
+  /* Equal-size cards: show 6 lines, the "+" button reveals the rest */
+  min-height: calc(0.9rem * 1.7 * 6);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden;
+}
+.rr-review.is-open blockquote p { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+.rr-review-more {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 0;
+  border: 0; background: none; color: var(--electric); font: 700 0.82rem/1 "Inter", sans-serif; cursor: pointer;
+}
+.rr-review-more span {
+  display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--ice); font-size: 1rem; line-height: 1; transition: transform .2s;
+}
+.rr-review-more:hover span { background: #fff; }
+.rr-review-more[hidden] { display: inline-flex; visibility: hidden; }
+@media (max-width: 680px) { .rr-review-grid > .rr-review { flex-basis: 100%; min-width: 0; } }
 #reviews { padding: 72px 5%; }
 
 /* Workshop pages: centre the hero copy (it was offset ~150px left), keep the decorative
@@ -5453,3 +5476,31 @@ body.rr-workshop #hero h1 {
   text-wrap: balance;
 }
 body.rr-workshop #hero .meta-row { margin-top: 22px !important; }
+
+/* Career page icon boxes: line icons in the brand blue */
+.wyg-icon svg, .t-icon svg, .why-card .icon svg, .icon > svg { color: var(--electric); flex-shrink: 0; }
+.icon:has(> svg), .wyg-icon:has(> svg), .t-icon:has(> svg) {
+  display: inline-grid !important; place-items: center !important;
+  width: 44px !important; height: 44px !important; min-width: 44px !important; flex: 0 0 44px !important;
+  padding: 0 !important; border-radius: 12px !important; background: var(--ice) !important;
+  border: 1px solid var(--line) !important; font-size: 0 !important; line-height: 0 !important;
+}
+.chk:has(> svg) {
+  display: inline-grid !important; place-items: center; width: 20px !important; height: 20px !important; flex: 0 0 20px;
+  margin-top: 1px !important; border-radius: 6px !important; background: var(--ice) !important;
+  border: 1px solid var(--line); color: var(--electric) !important;
+}
+.chk:has(> svg)::before { content: none !important; display: none !important; }
+.chk svg { width: 12px; height: 12px; }
+/* Real classroom photo in the hero: keep the instructor and screen in frame */
+img[src$="img_1.webp"] { object-position: 60% 45% !important; }
+/* Inner-page heroes (AI course, career): same calmer heading scale as the homepage */
+body:not(.rr-workshop) .rr-immersive-hero:not(#hero) h1 {
+  font-size: clamp(2.3rem, 4.4vw, 4rem) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.035em !important;
+  margin-bottom: 22px !important;
+  text-wrap: balance;
+}
+body:not(.rr-workshop) .rr-immersive-hero:not(#hero) h1 { max-width: 860px !important; }
+body:not(.rr-workshop) .rr-immersive-hero:not(#hero) { min-height: 0 !important; }

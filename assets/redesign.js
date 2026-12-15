@@ -238,6 +238,30 @@
     contactSection.style.setProperty("background-color", "#102b59", "important");
   }
 
+  // Review cards: equal height (6 lines); a "+" button expands reviews that are longer
+  document.querySelectorAll(".rr-review").forEach((card) => {
+    const text = card.querySelector("blockquote p");
+    if (!text) return;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "rr-review-more";
+    btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML = '<span aria-hidden="true">+</span>Read full review';
+    btn.addEventListener("click", () => {
+      const open = card.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", String(open));
+      btn.innerHTML = open ? '<span aria-hidden="true">−</span>Show less' : '<span aria-hidden="true">+</span>Read full review';
+    });
+    card.appendChild(btn);
+    const check = () => {
+      if (card.classList.contains("is-open")) return;
+      btn.hidden = text.scrollHeight <= text.clientHeight + 2;
+    };
+    check();
+    if (document.fonts) document.fonts.ready.then(check);
+    addEventListener("resize", check);
+  });
+
   const hero = document.querySelector("#hero, .hero-bg, body > section:first-of-type");
   if (hero && !hero.classList.contains("page-wrap")) {
     hero.classList.add("rr-immersive-hero");
