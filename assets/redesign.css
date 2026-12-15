@@ -5504,3 +5504,34 @@ body:not(.rr-workshop) .rr-immersive-hero:not(#hero) h1 {
 }
 body:not(.rr-workshop) .rr-immersive-hero:not(#hero) h1 { max-width: 860px !important; }
 body:not(.rr-workshop) .rr-immersive-hero:not(#hero) { min-height: 0 !important; }
+
+/* Map link: compact row card (pin left, aligned with the contact icons; arrow right) */
+.rr-map-link {
+  justify-content: flex-start !important;
+  height: auto !important; min-height: 0 !important;
+  gap: 14px !important;
+  padding: 14px 16px !important;
+  border-radius: 14px !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  transition: background .2s, border-color .2s, transform .2s;
+}
+.rr-map-link:hover { background: rgba(255, 255, 255, 0.1) !important; border-color: rgba(130, 174, 255, 0.5) !important; }
+.rr-map-link::after {
+  content: "↗"; margin-left: auto; padding-left: 8px;
+  font: 700 1.1rem/1 "Inter", sans-serif; color: #8ab5ff; transition: transform .2s;
+}
+.rr-map-link:hover::after { transform: translate(2px, -2px); }
+.rr-map-pin { width: 38px !important; height: 38px !important; border-radius: 10px !important; box-shadow: none !important; }
+.rr-map-text strong { color: #fff; }
+.rr-map-text small { color: #8ab5ff !important; }
+/* Old map-embed wrappers: no frame around the compact map card */
+.map-wrap:has(> .rr-map-link), .footer-map:has(> .rr-map-link) {
+  border: 0 !important; border-radius: 0 !important; overflow: visible !important;
+  height: auto !important; min-height: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important;
+}
+/* Enquiry form title: same size on every page (some pages use h2 for heading order) */
+.contact-form-box > h2 {
+  font-family: "Manrope", sans-serif !important; font-size: 1.05rem !important; font-weight: 700 !important;
+  line-height: 1.65 !important; letter-spacing: -0.035em !important; margin: 0 0 24px !important; max-width: none !important;
+}
