@@ -4842,9 +4842,10 @@ body.rr-site > .mobile-menu {
 /* Hero carousel main heading ONLY (4 slide <h1>s inside #heroSlider). Does not affect any other heading. */
 #heroSlider .hero-slide .hero-inner h1,
 #heroSlider .hero-slide .hero-inner h2.hero-title {
-  font-family: "RR Hero Heading", "Poppins", "Inter", sans-serif !important;
-  font-weight: 600 !important;
-  letter-spacing: -0.01em !important;
+  font-family: "Manrope", "Inter", sans-serif !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.04 !important;
 }
 
 /* Poppins descenders are deeper than Inter's; extend the gradient paint area so p/g/y are not clipped (net layout unchanged). */
@@ -5352,3 +5353,13 @@ body.rr-workshop #hero .hero-ctas {
 @media (max-width: 860px) { .rr-why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 @media (max-width: 560px) { .rr-why-grid { grid-template-columns: 1fr !important; } }
 .rr-gold { color: #f5b301; }
+
+/* Hero slider headings: Manrope at a calmer size so they sit in 2-3 lines */
+#heroSlider .hero-slide .hero-inner h1,
+#heroSlider .hero-slide .hero-inner h2.hero-title {
+  font-size: clamp(2.3rem, 4.4vw, 4rem) !important;
+  max-width: 760px !important;
+  text-wrap: balance;
+}
+#heroSlider .hero-slide .hero-inner h1,
+#heroSlider .hero-slide .hero-inner h2.hero-title { margin-bottom: 22px !important; }
