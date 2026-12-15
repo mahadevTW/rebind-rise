@@ -1299,7 +1299,7 @@
 
     .courses-wrapper {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 24px;
       margin-top: 56px;
       align-items: stretch;
@@ -3021,11 +3021,15 @@
         {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": [
-            "Saturday",
-            "Sunday"
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
           ],
-          "opens": "09:00",
-          "closes": "18:00"
+          "opens": "10:00",
+          "closes": "19:00"
         }
       ],
       "priceRange": "₹₹",
@@ -3145,7 +3149,9 @@
         "@type": "Offer",
         "category": "Paid",
         "availability": "https://schema.org/InStock",
-        "url": "https://rebindrise.com/ai-engineering-course"
+        "url": "https://rebindrise.com/ai-engineering-course",
+        "price": "40000",
+        "priceCurrency": "INR"
       }
     },
     {
@@ -3470,7 +3476,7 @@
               </div>
             </div>
             <div class="hero-img-col fi">
-              <img decoding="async" width="1200" height="900" src="assets/meetup-1.webp" alt="Pune AI Builders community at a past meetup" loading="lazy" />
+              <img decoding="async" width="900" height="1200" src="assets/meetup-1.webp" alt="Pune AI Builders community at a past meetup" loading="lazy" />
             </div>
           </div>
           <div class="hero-slide-stats">
@@ -4256,51 +4262,41 @@
       </div>
       <div class="courses-wrapper fi container">
 
-        <!-- AGENTIC AI -->
-        <div class="course-card featured">
-          <div class="course-header">
-            <div>
-              <span class="course-badge badge-ai">Flagship Program</span>
-              <span class="course-badge badge-new">New Cohort · Starts 1 January 2027</span>
+        <!-- AGENTIC AI (flagship) -->
+        <article class="rr-flagship">
+          <div class="rr-flagship-main">
+            <div class="rr-flagship-badges">
+              <span class="rr-flagship-badge">Flagship Program</span>
+              <span class="rr-flagship-badge is-new">New cohort · Starts 1 January 2027</span>
             </div>
             <h3>Agentic AI Engineering Masterclass Cohort</h3>
-            <p>Go from LLM basics to building and deploying production-style AI applications, RAG systems, and
-              multi-agent workflows — all in 10 weekends.</p>
-          </div>
-          <div class="course-body">
-            <div class="course-meta-row">
-              <span class="meta-chip">10-Week Weekend Program</span>
-              <span class="meta-chip">In-Person / Online</span>
-              <span class="meta-chip"><span class="icon">⏱️</span> 4–5 hrs/day</span>
-              <span class="meta-chip">100% Hands-On</span>
-              <span class="meta-chip">₹40,000</span>
-            </div>
-            <ul class="course-outcomes">
-              <li>Build AI apps with LLM Model, streaming, structured outputs, and tool calling</li>
-              <li>Design RAG systems using embeddings, Vector DB, and semantic retrieval</li>
-              <li>Create autonomous agents with planning, memory, and multi-agent coordination</li>
-              <li>Integrate & Build MCP tools, servers.</li>
-              <li>Deploy production-ready AI application on Railway / Render</li>
-              <li>Graduate with a portfolio-grade AI Engineering Assistant capstone</li>
+            <p class="rr-flagship-desc">Go from LLM basics to building and deploying production-style AI applications, RAG
+              systems, and multi-agent workflows, all in 10 weekends of 100% hands-on, live-coding sessions.</p>
+            <h4 class="rr-flagship-sub">What you'll build</h4>
+            <ul class="rr-flagship-outcomes">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Build AI apps with LLMs, streaming, structured outputs, and tool calling</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Design RAG systems using embeddings, Vector DB, and semantic retrieval</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Create autonomous agents with planning, memory, and multi-agent coordination</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Integrate and build MCP tools and servers</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Deploy a production-ready AI application on Railway / Render</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Graduate with a portfolio-grade AI Engineering Assistant capstone</span></li>
             </ul>
-            <div class="course-ctas">
-              <a href="https://rzp.io/rzp/MJnDISnQ" class="cta-main" target="_blank">
-                Enroll Now
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-              </a>
-              <a href="https://wa.me/919156929220?text=Hi%2C%20I%27m%20interested%20in%20the%20Agentic%20AI%20Cohort"
-                class="cta-wa" target="_blank">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                  <path
-                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                </svg>
-                WhatsApp
-              </a>
-            </div>
+            <a class="rr-flagship-link" href="/ai-engineering-course">See the full curriculum →</a>
           </div>
-        </div>
+          <aside class="rr-flagship-facts" aria-label="Cohort details">
+            <dl>
+              <div><dt>Starts</dt><dd>1 January 2027</dd></div>
+              <div><dt>Schedule</dt><dd>10 weekends · Sat &amp; Sun, 4–5 hrs/day</dd></div>
+              <div><dt>Format</dt><dd>In person, Hinjawadi + online access</dd></div>
+              <div><dt>Approach</dt><dd>100% hands-on, live coding</dd></div>
+              <div><dt>Batch size</dt><dd>Max 25 students</dd></div>
+              <div><dt>Rating</dt><dd><span class="rr-gold">★</span> 4.9 · 101 Google reviews</dd></div>
+            </dl>
+            <div class="rr-flagship-price"><span>Course fee</span><strong>₹40,000</strong></div>
+            <a href="https://rzp.io/rzp/MJnDISnQ" class="rr-flagship-cta" target="_blank" rel="noopener">Enroll Now →</a>
+            <a href="https://wa.me/919156929220?text=Hi%2C%20I%27m%20interested%20in%20the%20Agentic%20AI%20Cohort" class="rr-flagship-wa" target="_blank" rel="noopener">Ask on WhatsApp</a>
+          </aside>
+        </article>
 
 
       </div>
@@ -4515,17 +4511,17 @@
                   debug, and build in every single session.</span></div>
             </div>
             <div class="diff-item">
-              <div class="diff-icon">03</div>
+              <div class="diff-icon">02</div>
               <div class="diff-text"><strong>One Evolving Project</strong><span>Build a single production-style capstone
                   over 10 weeks — not disconnected demos.</span></div>
             </div>
             <div class="diff-item">
-              <div class="diff-icon">04</div>
+              <div class="diff-icon">03</div>
               <div class="diff-text"><strong>Modern Engineering Patterns</strong><span>Learn architecture, retrieval,
                   agents, deployment — skills that transfer to real jobs.</span></div>
             </div>
             <div class="diff-item">
-              <div class="diff-icon">02</div>
+              <div class="diff-icon">04</div>
               <div class="diff-text"><strong>Weekend-Friendly</strong><span>Saturday + Sunday only. Keep your weekday
                   job while upskilling seriously.</span></div>
             </div>
@@ -4617,17 +4613,17 @@
       </div>
       <div class="testi-grid fi container">
         <div class="testi-item">
-          <img decoding="async" width="1200" height="900" src="assets/testimonial-1.webp" alt="RebindRise AI Engineering cohort in session at Hinjawadi, Pune"
+          <img decoding="async" width="900" height="1200" src="assets/testimonial-1.webp" alt="RebindRise AI Engineering cohort in session at Hinjawadi, Pune"
             loading="lazy" />
           <div class="testi-cap">Live cohort session</div>
         </div>
         <div class="testi-item">
-          <img decoding="async" width="1200" height="900" src="assets/testimonial-2.webp" alt="Students attending a RebindRise AI Engineering cohort session"
+          <img decoding="async" width="900" height="1200" src="assets/testimonial-2.webp" alt="Students attending a RebindRise AI Engineering cohort session"
             loading="lazy" />
           <div class="testi-cap">Hands-on classroom learning</div>
         </div>
         <div class="testi-item">
-          <img decoding="async" width="1200" height="900" src="assets/testimonial-3.webp" alt="Full cohort room during a RebindRise AI Engineering session"
+          <img decoding="async" width="900" height="1200" src="assets/testimonial-3.webp" alt="Full cohort room during a RebindRise AI Engineering session"
             loading="lazy" />
           <div class="testi-cap">Full house, every cohort</div>
         </div>

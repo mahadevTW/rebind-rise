@@ -7,6 +7,7 @@
   const isHome = page === "index" && !path.includes("/workshops/");
   const home = "/";
   document.body.classList.add("rr-site");
+  if (path.includes("/workshops/")) document.body.classList.add("rr-workshop");
   document.body.dataset.page = page;
 
   const icon = (name) => {
@@ -907,9 +908,14 @@
     progress.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
     topbar.classList.toggle("is-scrolled", scrollY > 18);
     if (!reduceMotion && hero) hero.style.setProperty("--rr-parallax", `${Math.max(-1, Math.min(1, scrollY / Math.max(hero.offsetHeight, 1))) * 54}px`);
-    if (sections.length) {
+    if (isHome && sections.length) {
+      // Pick the section whose top most recently passed the marker (document order, not nav order).
       let active = sections[0];
-      sections.forEach((item) => { if (item.section.getBoundingClientRect().top <= innerHeight * .36) active = item; });
+      let bestTop = -Infinity;
+      sections.forEach((item) => {
+        const top = item.section.getBoundingClientRect().top;
+        if (top <= innerHeight * .36 && top > bestTop) { active = item; bestTop = top; }
+      });
       sectionLinks.forEach((link) => link.classList.toggle("is-active", link === active.link));
     }
     const center = innerHeight * .58;
