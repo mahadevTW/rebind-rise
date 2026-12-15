@@ -3378,30 +3378,7 @@
                 Get a personalized roadmap built for you. Our AI-powered Career Guidance Platform combined with 1-on-1
                 Expert Mentorship helps you identify the fastest path to a better role, company, and salary.
               </p>
-              <div class="career-pillars">
-                <div class="career-pillar">
-                  <div class="career-pillar-icon">01</div>
-                  <div class="career-pillar-title">Better Package</div>
-                  <div class="career-pillar-sub">Higher salary. Better growth.</div>
-                </div>
-                <div class="career-pillar">
-                  <div class="career-pillar-icon">03</div>
-                  <div class="career-pillar-title">Better Company</div>
-                  <div class="career-pillar-sub">Top companies. Great culture.</div>
-                </div>
-                <div class="career-pillar">
-                  <div class="career-pillar-icon">02</div>
-                  <div class="career-pillar-title">Better Role</div>
-                  <div class="career-pillar-sub">Meaningful work. Faster growth.</div>
-                </div>
-              </div>
               <div class="hero-ctas">
-                <a href="https://app.rebindrise.com" class="hero-cta-primary">
-                  Get Your Personalized Career Roadmap
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                  </svg>
-                </a>
                 <a href="https://wa.me/919156929220?text=Hi%2C%20I%27m%20looking%20for%20a%20Career%20Switch%20or%20Career%20Upgrade%20guidance"
                   class="hero-cta-wa" target="_blank">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -3419,12 +3396,28 @@
                 </a>
               </div>
               <div class="hero-trust">
-                <span>100% Personalized Guidance</span>
-                <span>AI-Powered Career Analysis</span>
-                <span>1-on-1 Expert Mentorship</span>
                 <span>Mock Interview</span>
                 <span>Industry-Aligned Roadmap</span>
               </div>
+            </div>
+            <div class="hero-img-col rr-career-col fi">
+              <div class="career-pillars">
+                  <div class="career-pillar">
+                    <div class="career-pillar-icon">01</div>
+                    <div class="career-pillar-title">Better Package</div>
+                    <div class="career-pillar-sub">Higher salary. Better growth.</div>
+                  </div>
+                  <div class="career-pillar">
+                    <div class="career-pillar-icon">02</div>
+                    <div class="career-pillar-title">Better Company</div>
+                    <div class="career-pillar-sub">Top companies. Great culture.</div>
+                  </div>
+                  <div class="career-pillar">
+                    <div class="career-pillar-icon">03</div>
+                    <div class="career-pillar-title">Better Role</div>
+                    <div class="career-pillar-sub">Meaningful work. Faster growth.</div>
+                  </div>
+                </div>
             </div>
           </div>
           <div class="hero-slide-stats">
@@ -5005,6 +4998,8 @@
       const total = slider.children.length;
       let current = 0;
       let autoTimer = null;
+      let heroVisible = true;
+      new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; }).observe(slider);
 
       function goTo(idx) {
         current = (idx + total) % total;
@@ -5016,11 +5011,25 @@
           el.classList.remove('visible');
           requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('visible')));
         });
+        fitHeight();
       }
+
+      // On phones the slides differ a lot in height: size the slider to the active
+      // slide so short slides don't leave empty space. Desktop keeps one fixed height.
+      const mobile = window.matchMedia('(max-width: 760px)');
+      function fitHeight() {
+        if (mobile.matches) {
+          slider.style.setProperty('height', slider.children[current].offsetHeight + 'px', 'important');
+        } else {
+          slider.style.removeProperty('height');
+        }
+      }
+      window.addEventListener('resize', fitHeight);
 
       function startAuto() {
         stopAuto();
-        autoTimer = setInterval(() => goTo(current + 1), 5000);
+        // Only auto-advance while the hero is on screen
+        autoTimer = setInterval(() => { if (heroVisible) goTo(current + 1); }, 5000);
       }
       function stopAuto() { clearInterval(autoTimer); }
 
@@ -5038,6 +5047,8 @@
 
       goTo(0);
       startAuto();
+      if (document.fonts) document.fonts.ready.then(fitHeight);
+      window.addEventListener('load', fitHeight);
     })();
 
     // Scroll fade-in
