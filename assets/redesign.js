@@ -970,4 +970,63 @@
       history.pushState(null, "", link.getAttribute("href"));
     });
   });
+
+  // Inline 9:16 student feedback videos (lazy click-to-play, single active video)
+  const videoCards = [...document.querySelectorAll(".rr-video-card")];
+  const pauseOtherVideos = (current) => {
+    videoCards.forEach((other) => {
+      const otherVideo = other.querySelector(".rr-video-el");
+      if (otherVideo && otherVideo !== current && !otherVideo.paused) otherVideo.pause();
+    });
+  };
+  videoCards.forEach((card) => {
+    const video = card.querySelector(".rr-video-el");
+    const playBtn = card.querySelector(".rr-video-play");
+    const errorEl = card.querySelector(".rr-video-error");
+    if (!video || !playBtn) return;
+
+    const showError = () => {
+      card.classList.remove("is-playing");
+      video.controls = false;
+      if (errorEl) errorEl.hidden = false;
+    };
+
+    playBtn.addEventListener("click", () => {
+      if (errorEl) errorEl.hidden = true;
+      if (!video.getAttribute("src") && video.dataset.src) {
+        video.src = video.dataset.src;
+      }
+      pauseOtherVideos(video);
+      video.controls = true;
+      card.classList.add("is-playing");
+      const attempt = video.play();
+      if (attempt && typeof attempt.catch === "function") attempt.catch(showError);
+    });
+
+    video.addEventListener("play", () => {
+      if (errorEl) errorEl.hidden = true;
+      pauseOtherVideos(video);
+      card.classList.add("is-playing");
+    });
+    video.addEventListener("error", showError);
+    video.addEventListener("ended", () => {
+      card.classList.remove("is-playing");
+      video.controls = false;
+    });
+  });
+
+  // Auto-pause any playing feedback video when it scrolls mostly out of view
+  if ("IntersectionObserver" in window && videoCards.length) {
+    const videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) return;
+          const video = entry.target.querySelector(".rr-video-el");
+          if (video && !video.paused) video.pause();
+        });
+      },
+      { threshold: 0.35 }
+    );
+    videoCards.forEach((card) => videoObserver.observe(card));
+  }
 })();
